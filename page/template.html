@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RETRO SIEVE 48</title>
+<meta name="description" content="225 numbers in a spiral, 224 blue lamps, six switches. Press 2, 3, 5, 7, 11 and 13: their multiples go dark, and the primes are left. No processor, no program.">
+<meta property="og:title" content="RETRO SIEVE 48"><meta property="og:description" content="225 numbers in a spiral, 224 blue lamps, six switches. Their multiples go dark, and the primes are left. No processor, no program.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://harukaappscreate.github.io/retro-sieve-48/"><meta property="og:image" content="https://harukaappscreate.github.io/retro-sieve-48/card.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://harukaappscreate.github.io/retro-sieve-48/card.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%23f7db54'/%3E%3Cpath d='M8 9H6V6h4v5H4V4h8v9H2' fill='none' stroke='%231a1a1a' stroke-width='1.2'/%3E%3Ccircle cx='8' cy='8' r='1.2' fill='%231438c8'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Sieve;src:url(%FONT%) format("woff2");font-display:swap}
+@font-face{font-family:SieveJ;src:url(%FONT%) format("woff2");size-adjust:122%;font-display:swap}
+:root{--board:#22372f;--chalk:#eef3ea;--soft:#b9cbbf;--pad:#f7db54;--ink:#17181a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--board);color:var(--chalk);font:18px/1.55 Sieve,"Hiragino Maru Gothic ProN","Zen Maru Gothic","Hiragino Sans","Noto Sans JP",system-ui,sans-serif}
+html[lang=ja] body{font-family:SieveJ,"Hiragino Maru Gothic ProN","Zen Maru Gothic","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;font-size:16.5px;line-height:1.75}html[lang=ja] h1,html[lang=ja] #six{font-family:Sieve}
+#stage{position:relative;height:min(124vw,76vh);min-height:380px}
+#gl{display:block;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-4px}
+#lang{position:absolute;right:12px;top:12px;background:var(--board)}
+main{padding:12px 20px 56px;max-width:720px;margin:0 auto}
+h1{margin:0;font-size:34px;line-height:1.1;font-weight:400;letter-spacing:.02em;color:var(--pad)}
+.lead{margin:6px 0 0;word-break:auto-phrase}
+#six{display:flex;gap:9px;margin:18px 0 0}
+#six button{flex:1;max-width:74px;height:58px;padding:0;font-size:30px;line-height:1;border-radius:50%/48%;border:2px solid var(--pad);color:var(--pad)}
+#six button[aria-pressed=true]{background:var(--pad);color:var(--ink);border-color:var(--pad)}
+#now{min-height:12.2em;padding:16px 0 0}
+#a{font-size:29px;line-height:1.25;margin:0;color:var(--pad)}
+#b,#c{margin:5px 0 0;word-break:auto-phrase}#c{color:var(--soft);font-size:.92em}
+.r{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+button{font:inherit;line-height:1.3;border:1.5px solid var(--soft);border-radius:9px 12px 8px 13px;background:transparent;color:var(--chalk);padding:8px 15px;cursor:pointer;touch-action:manipulation}
+button:hover{background:#33503f}#six button[aria-pressed=true]:hover{background:#ffe97c}
+.go{background:var(--chalk);color:var(--ink);border-color:var(--chalk)}.go:hover{background:#d5ddd0}
+button[aria-pressed=true]{background:var(--soft);color:var(--ink);border-color:var(--soft)}
+.small button{padding:6px 12px;font-size:.93em;border-color:#6f8a7a}
+button:focus-visible,#gl:focus-visible,a:focus-visible{outline:3px solid var(--pad);outline-offset:2px}
+section{margin-top:32px}h2{font-size:25px;font-weight:400;margin:0 0 4px;color:var(--pad)}html[lang=ja] h2{font-size:21px;font-weight:700}ul{margin:0;padding-left:1.1em}li{margin:7px 0;word-break:auto-phrase}a{color:var(--pad)}
+footer{margin-top:38px;font-size:.92em;color:var(--soft)}
+@media(min-width:980px){body{display:grid;grid-template-columns:minmax(0,1fr) minmax(390px,33vw)}#stage{position:sticky;top:0;height:100vh;height:100dvh}main{padding:40px 40px 64px 12px;max-width:640px;margin:0}h1{font-size:44px}}
+@media(max-width:979px){#stage{padding-top:50px}#lang{top:8px}h1{font-size:30px}#a{font-size:25px}#six button{height:50px;font-size:26px}#now{min-height:10.5em}}
+</style></head><body>
+<div id="stage"><canvas id="gl" tabindex="0" aria-label="RETRO SIEVE 48"></canvas><button id="lang"></button></div>
+<main>
+<h1>RETRO SIEVE 48</h1><p class="lead" data-t="lead"></p>
+<div id="six" role="group"></div>
+<div id="now" aria-live="polite"><p id="a"></p><p id="b"></p><p id="c"></p></div>
+<div class="r"><button class="go" data-do="all" data-t="bAll"></button><button data-do="clear" data-t="bNew"></button><button id="join" data-do="join"></button></div>
+<div class="r small"><button data-v="all" data-t="vAll"></button><button data-v="close" data-t="vClose"></button><button data-v="back" data-t="vBack"></button><button id="play" data-do="play"></button><button id="snd"></button></div>
+<section><h2 data-t="h1"></h2><ul data-t="touch"></ul></section>
+<section><h2 data-t="h2"></h2><ul data-t="what"></ul></section>
+<section><h2 data-t="h4"></h2><ul data-t="music"></ul></section>
+<section><h2 data-t="h3"></h2><ul data-t="page"></ul></section>
+<footer>RETRO SIEVE 48, haruka_apps 2027. <a href="https://github.com/harukaappscreate/retro-sieve-48">GitHub</a></footer>
+</main>
+<script type="module">/* three.js, MIT, (c) three.js authors. Typeface: made from Gochi Hand, (c) Juan Pablo del Peral, SIL Open Font License 1.1. The board and this page: haruka_apps, MIT. */
+%JS%</script></body></html>

@@ -1,0 +1,4931 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "aee187b8-4dab-42e4-9ac8-90efda9e8075")
+  (paper "A2")
+  (title_block
+    (title "RETRO SIEVE 48 - Row 3")
+    (date "2027-01-01")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Not built, not tested")
+    (comment 2 "License: MIT (c) 2027 haruka_apps"))
+  (lib_symbols
+    (symbol "SieveParts:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SieveParts:LED"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "LED"
+        (at 0 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "LED diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Light emitting diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "LED_0_1"
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy 1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "LED_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SieveParts:D"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "D"
+        (at 0 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Sim.Device" "D"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Sim.Pins" "1=K 2=A"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "D_0_1"
+        (polyline
+          (pts
+            (xy -1.27 1.27)
+            (xy -1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 0)
+            (xy -1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 1.27)
+            (xy 1.27 -1.27)
+            (xy -1.27 0)
+            (xy 1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "D_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))))
+  (text "199: prime"
+    (at 24.86 35.48 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "40db0eab-42e7-4304-94e6-8d1756bfa417"))
+  (polyline
+    (pts
+      (xy 22.86 30.48)
+      (xy 83.874 30.48)
+      (xy 83.874 76.2)
+      (xy 22.86 76.2)
+      (xy 22.86 30.48))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "da13a181-f9a7-4240-9b26-b2748fb59f14"))
+  (text "146 = 2 x 73"
+    (at 24.86 85.2 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "d2bc97c4-f568-4a55-baaa-aeefbad6c494"))
+  (polyline
+    (pts
+      (xy 22.86 80.2)
+      (xy 120.294 80.2)
+      (xy 120.294 125.92)
+      (xy 22.86 125.92)
+      (xy 22.86 80.2))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "7a256876-737d-4458-b5a3-341f26085cb6"))
+  (text "101: prime"
+    (at 24.86 134.92 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "fdf5e467-7435-4734-9872-6b06f96a81e3"))
+  (polyline
+    (pts
+      (xy 22.86 129.92)
+      (xy 83.874 129.92)
+      (xy 83.874 175.64)
+      (xy 22.86 175.64)
+      (xy 22.86 129.92))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "b3b0da6a-9d0a-475a-932f-fdced0fefd03"))
+  (text "100 = 2 x 2 x 5 x 5"
+    (at 24.86 184.64 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "fe5da250-c7f9-435b-9a73-0a6d139c5fc0"))
+  (polyline
+    (pts
+      (xy 22.86 179.64)
+      (xy 156.714 179.64)
+      (xy 156.714 225.36)
+      (xy 22.86 225.36)
+      (xy 22.86 179.64))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "4709b168-dbb2-4b9f-a2a0-bb5e3a044f5c"))
+  (text "99 = 3 x 3 x 11"
+    (at 24.86 234.36 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "98d24448-e8aa-4daa-8e55-b7cdbebb8698"))
+  (polyline
+    (pts
+      (xy 22.86 229.36)
+      (xy 154.114 229.36)
+      (xy 154.114 273.78)
+      (xy 22.86 273.78)
+      (xy 22.86 229.36))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "5be35762-fbd0-4585-83b6-0790ff33d14d"))
+  (text "98 = 2 x 7 x 7"
+    (at 200.86 35.48 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "15716be9-32f9-47c7-8d26-df7babd4ae97"))
+  (polyline
+    (pts
+      (xy 198.86 30.48)
+      (xy 328.814 30.48)
+      (xy 328.814 74.9)
+      (xy 198.86 74.9)
+      (xy 198.86 30.48))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "c6c44646-e9dc-42a1-a3be-3a2cad5f4e55"))
+  (text "97: prime"
+    (at 200.86 83.9 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "ec457518-014c-4b49-93af-2783dd4b6e74"))
+  (polyline
+    (pts
+      (xy 198.86 78.9)
+      (xy 258.574 78.9)
+      (xy 258.574 123.32)
+      (xy 198.86 123.32)
+      (xy 198.86 78.9))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "65654921-e551-47d5-831a-c6f0f111aa9f"))
+  (text "96 = 2 x 2 x 2 x 2 x 2 x 3"
+    (at 200.86 132.32 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "ce849f7f-df77-4a28-90fe-e534c3506586"))
+  (polyline
+    (pts
+      (xy 198.86 127.32)
+      (xy 328.814 127.32)
+      (xy 328.814 171.74)
+      (xy 198.86 171.74)
+      (xy 198.86 127.32))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "e944b9be-4837-48dc-91ea-5dcbdb67c21d"))
+  (text "95 = 5 x 19"
+    (at 200.86 180.74 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "a7269b3e-effc-4faa-9b21-6a07281231f8"))
+  (polyline
+    (pts
+      (xy 198.86 175.74)
+      (xy 293.694 175.74)
+      (xy 293.694 220.16)
+      (xy 198.86 220.16)
+      (xy 198.86 175.74))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "b8d161db-0731-4200-95a0-0ca805ed08d0"))
+  (text "94 = 2 x 47"
+    (at 200.86 229.16 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "a74d7259-4487-437d-99aa-0b5cdd791abb"))
+  (polyline
+    (pts
+      (xy 198.86 224.16)
+      (xy 293.694 224.16)
+      (xy 293.694 268.58)
+      (xy 198.86 268.58)
+      (xy 198.86 224.16))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "e2d26265-8335-4e73-b6dc-f4a6dc9c3a7d"))
+  (text "93 = 3 x 31"
+    (at 376.86 35.48 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "30a4cf5f-8386-4d2a-bf62-c9cab872b723"))
+  (polyline
+    (pts
+      (xy 374.86 30.48)
+      (xy 469.694 30.48)
+      (xy 469.694 74.9)
+      (xy 374.86 74.9)
+      (xy 374.86 30.48))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "0ccb9201-a91f-444c-898e-59ce93e4de29"))
+  (text "92 = 2 x 2 x 23"
+    (at 376.86 83.9 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "4b648534-aa3f-49b1-a2e8-fb8ed3a9fd98"))
+  (polyline
+    (pts
+      (xy 374.86 78.9)
+      (xy 469.694 78.9)
+      (xy 469.694 123.32)
+      (xy 374.86 123.32)
+      (xy 374.86 78.9))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "da746819-1753-4df1-b4f9-f49e683cc60b"))
+  (text "91 = 7 x 13"
+    (at 376.86 132.32 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "cfe172f2-9538-47d4-9bbc-cdfe85f5067a"))
+  (polyline
+    (pts
+      (xy 374.86 127.32)
+      (xy 506.114 127.32)
+      (xy 506.114 171.74)
+      (xy 374.86 171.74)
+      (xy 374.86 127.32))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "c6b808e1-9502-48a3-8574-7136ad6a1665"))
+  (text "132 = 2 x 2 x 3 x 11"
+    (at 376.86 180.74 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "c29bedff-7776-4f2a-86bb-c6a47ba1dec1"))
+  (polyline
+    (pts
+      (xy 374.86 175.74)
+      (xy 546.434 175.74)
+      (xy 546.434 221.46)
+      (xy 374.86 221.46)
+      (xy 374.86 175.74))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "a4afa0ad-37cd-4d2e-b952-99f31c06d3e2"))
+  (text "181: prime"
+    (at 376.86 230.46 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "ffaba70e-a379-4f3a-a34b-5de96817b4f8"))
+  (polyline
+    (pts
+      (xy 374.86 225.46)
+      (xy 435.874 225.46)
+      (xy 435.874 271.18)
+      (xy 374.86 271.18)
+      (xy 374.86 225.46))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "0f174bb4-0d47-408a-9ccd-174c742a5c21"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 31.75 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3f3ab890-606c-41fa-8242-e72da02430b4")
+    (property "Reference" "R199"
+      (at 34.036 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 34.036 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 31.75 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 31.75 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 31.75 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "072345e9-e286-483b-a98a-51d4600a838a"))
+    (pin "2"
+      (uuid "7cbf2d44-bb09-45a7-9aaf-62eb6e014ded"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R199")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 31.75 52.07)
+      (xy 31.75 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b93635ec-9bfc-4a7e-90cf-8b8ca9d1c250"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 31.75 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "31efc0a4-9eef-4079-b3de-bf2882c84e59")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 31.75 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 31.75 59.69)
+      (xy 31.75 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8e6ecb9f-b849-47b3-9f6c-6f39889d31df"))
+  (label "N199"
+    (at 31.75 62.23 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "38fb02df-6449-4ba2-b284-97a4f02ab66d"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 59.69 53.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ce8c0eee-99f2-43fc-a801-7d85fce519f2")
+    (property "Reference" "D199"
+      (at 57.658 48.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 57.658 60.226 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 59.69 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 59.69 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 59.69 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7314a681-9657-41ec-a140-66dc236c049f"))
+    (pin "2"
+      (uuid "c1f1dbe3-3f67-4cf7-aa23-a1c8c7df7d19"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D199")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 55.88 53.34)
+      (xy 53.34 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b0a01492-b5a8-4802-9357-b0875d958cf3"))
+  (symbol
+    (lib_id "power:GND")
+    (at 53.34 53.34 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "02e5bd9b-9cd0-450f-92a3-c3e5229a2a60")
+    (property "Reference" "#PWR_ROW3_01"
+      (at 53.34 59.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 53.34 57.14 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 53.34 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 53.34 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ad64fa61-9b90-4b45-8677-d5c6d5f63e33"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_01")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 63.5 53.34)
+      (xy 66.04 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "579e75cb-30d3-4d01-a3cc-db64d6d838d6"))
+  (label "N199"
+    (at 66.04 53.34 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "452b03c2-eb6a-45ad-bac0-4db793ddaeeb"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 31.75 105.41 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4f10765b-123a-4711-b60e-51949835952e")
+    (property "Reference" "R146"
+      (at 34.036 100.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 34.036 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 31.75 105.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 31.75 105.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 31.75 105.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "e89fb9fb-b261-4d44-adbc-97736c8e5148"))
+    (pin "2"
+      (uuid "7bdb9389-4c90-45ee-b9b1-981cab902e89"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R146")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 31.75 101.6)
+      (xy 31.75 99.06))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e5294213-b2c9-4cd9-addf-c32a77cb77fd"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 31.75 99.06 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "b2b946c5-c5fe-4366-82c9-8b2fc4467e0a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 31.75 99.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 31.75 109.22)
+      (xy 31.75 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ac80c224-eb06-4552-96b2-5fea15311570"))
+  (label "N146"
+    (at 31.75 111.76 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "cf86e95b-6280-4741-817f-0e24cd7a72e8"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 59.69 102.87 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3e9ef3f1-28e9-44c5-ad86-5ea87038090a")
+    (property "Reference" "D146"
+      (at 57.658 98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 57.658 109.756 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 59.69 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 59.69 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 59.69 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "fcd011f0-aad7-423c-a057-8edc116fed4d"))
+    (pin "2"
+      (uuid "bbeb8dec-09e2-4bdc-8b3b-0f824ccbc41d"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D146")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 55.88 102.87)
+      (xy 53.34 102.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4c285c1c-8be8-44dd-9c81-fccf8f476041"))
+  (symbol
+    (lib_id "power:GND")
+    (at 53.34 102.87 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "d0b67fab-e4f1-4d8a-a9c5-3be2c87bb509")
+    (property "Reference" "#PWR_ROW3_02"
+      (at 53.34 108.87 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 53.34 106.67 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 53.34 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 53.34 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "45af6e88-773a-424d-9fd7-7daeb14c80db"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_02")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 63.5 102.87)
+      (xy 66.04 102.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "52b1579a-72fa-494b-9b37-318f65ccbe4a"))
+  (label "N146"
+    (at 66.04 102.87 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "ca9d026f-9bf2-4ba7-98e8-2e4cccea549e"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 96.52 102.87 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "23f55471-0044-45bf-a365-b93bb38a5fbe")
+    (property "Reference" "D1146"
+      (at 96.52 98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 96.52 108.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 96.52 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 96.52 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 96.52 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f40f64ba-85a4-4bfa-8e45-8e4c4b55bec1"))
+    (pin "2"
+      (uuid "8d7657cc-44c0-46a0-a0f4-2b1f719a04d1"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D1146")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 92.71 102.87)
+      (xy 90.17 102.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "10a7755a-8251-4a6d-8e76-eb8ac2d5f160"))
+  (global_label "L2"
+    (shape bidirectional)
+    (at 90.17 102.87 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "f52fa195-a189-4500-bb4f-dd68a847818f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 90.17 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 100.33 102.87)
+      (xy 102.87 102.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9a864b3b-b0ee-4712-ba6c-8865771e0dab"))
+  (label "N146"
+    (at 102.87 102.87 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "c701e497-b739-4d80-89cb-5b0b0eec3e28"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 31.75 156.21 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a2548517-078d-446b-8347-bbc9960299ff")
+    (property "Reference" "R101"
+      (at 34.036 151.13 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 34.036 162.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 31.75 156.21 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 31.75 156.21 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 31.75 156.21 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "11523efb-15ae-42bc-9ef0-28913a75c03d"))
+    (pin "2"
+      (uuid "4bdacfb3-e75c-41b0-abc4-c31c875f20d7"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R101")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 31.75 152.4)
+      (xy 31.75 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7295aea9-294e-4830-9faf-2de9d684e604"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 31.75 149.86 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "08da7ee2-5b1f-4f3e-980c-4ebe1c48350d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 31.75 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 31.75 160.02)
+      (xy 31.75 162.56))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dc985389-b6f5-455d-9d50-aa1f53ac6506"))
+  (label "N101"
+    (at 31.75 162.56 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "48bf34cf-a740-40d9-8003-ed018f2cf0a3"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 59.69 153.67 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e88ef953-eeda-46ec-8a31-5d43e8e3670c")
+    (property "Reference" "D101"
+      (at 57.658 148.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 57.658 160.556 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 59.69 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 59.69 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 59.69 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "3caaa75c-557e-4dc6-bccf-18c3d04ee470"))
+    (pin "2"
+      (uuid "61a2f418-f9ce-4f5b-88c3-64b393c77823"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D101")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 55.88 153.67)
+      (xy 53.34 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f23cdc51-de4d-4c73-9ce2-7aa94c246a08"))
+  (symbol
+    (lib_id "power:GND")
+    (at 53.34 153.67 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "47060c11-bf5e-4dad-b98f-3a9503f4dd2c")
+    (property "Reference" "#PWR_ROW3_03"
+      (at 53.34 159.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 53.34 157.47 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 53.34 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 53.34 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "bb938e99-28a4-464f-ba5c-dc58856b7773"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_03")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 63.5 153.67)
+      (xy 66.04 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0009f45e-471a-44d9-bdf3-a89e4be9d9e8"))
+  (label "N101"
+    (at 66.04 153.67 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "5b92786c-8984-48b9-a87e-a077f6e95e7a"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 31.75 205.74 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b0a53a56-517d-449c-a656-964c20f099f3")
+    (property "Reference" "R100"
+      (at 34.036 200.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 34.036 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 31.75 205.74 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 31.75 205.74 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 31.75 205.74 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9767856a-3297-4227-91e8-694d7bfde885"))
+    (pin "2"
+      (uuid "1095e6b2-03f2-43bd-8334-49011baa7e5d"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R100")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 31.75 201.93)
+      (xy 31.75 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cf9eb296-32c9-406a-9865-41e29d3ec776"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 31.75 199.39 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "0f2eefb3-6970-47d4-a7c6-c8aae7ff8c59")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 31.75 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 31.75 209.55)
+      (xy 31.75 212.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c26b5c16-1188-4e6e-af78-ef1a17c68bd6"))
+  (label "N100"
+    (at 31.75 212.09 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "73111ac9-dac7-4a69-b90b-caf7999d2f2e"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 59.69 203.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c819a5b3-24e9-46cc-9b6e-e1a7a0b6e4b7")
+    (property "Reference" "D100"
+      (at 57.658 198.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 57.658 210.086 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 59.69 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 59.69 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 59.69 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "78b0fe4b-d8ca-4844-b50f-cce2d20f6921"))
+    (pin "2"
+      (uuid "9e91617b-944f-49b1-9598-093dc60212e0"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D100")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 55.88 203.2)
+      (xy 53.34 203.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "372e4c53-db08-4fb5-bf95-eec4b59e7a03"))
+  (symbol
+    (lib_id "power:GND")
+    (at 53.34 203.2 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "70e7b158-4765-493b-abff-3c13068443d7")
+    (property "Reference" "#PWR_ROW3_04"
+      (at 53.34 209.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 53.34 207 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 53.34 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 53.34 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a452ac83-49fc-4dfa-bd9b-d9bd398ec253"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_04")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 63.5 203.2)
+      (xy 66.04 203.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "afaeda83-c5c4-47ee-b651-410635a35c21"))
+  (label "N100"
+    (at 66.04 203.2 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "36bb6433-6b05-467e-9973-fa743fd54178"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 96.52 203.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b465607a-1155-4784-8fed-7bb2c57ae65d")
+    (property "Reference" "D1100"
+      (at 96.52 198.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 96.52 209.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 96.52 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 96.52 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 96.52 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "b8cd0d09-9415-42c3-a5fb-2eca4c92a1e4"))
+    (pin "2"
+      (uuid "468ff8cd-408c-4f26-a298-38b6404d3bb7"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D1100")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 92.71 203.2)
+      (xy 90.17 203.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ede5106b-4a6a-473d-9c9a-2fe7bfaee54e"))
+  (global_label "L2"
+    (shape bidirectional)
+    (at 90.17 203.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "6a68093e-be3c-402e-8380-550dd273cbde")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 90.17 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 100.33 203.2)
+      (xy 102.87 203.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3bfcba3e-632c-4b65-81a1-37b3e73008e2"))
+  (label "N100"
+    (at 102.87 203.2 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "d975e028-8bbf-45a9-8d7e-f2e8cc6d8943"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 132.08 203.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "cd774c90-16ec-42b1-a295-87650e6a77c5")
+    (property "Reference" "D3100"
+      (at 132.08 198.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 132.08 209.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 132.08 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 132.08 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 132.08 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a1f8bb3b-42db-44df-890c-4792877a580b"))
+    (pin "2"
+      (uuid "75f828d9-3d8d-467f-85ff-ac21f2cd2d57"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D3100")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 128.27 203.2)
+      (xy 125.73 203.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b3004be4-2b50-48bc-8628-c41ec61128a5"))
+  (global_label "L5"
+    (shape bidirectional)
+    (at 125.73 203.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "1b69c032-fa24-4c61-96de-529a65ab2eff")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 125.73 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 135.89 203.2)
+      (xy 138.43 203.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "06397d87-03ab-4139-8039-278a02d73f1f"))
+  (label "N100"
+    (at 138.43 203.2 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "1d1abbe4-2514-4c25-99a5-963d2de64f4e"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 31.75 255.27 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "32c28efd-54ae-451e-8360-0b34e5a128eb")
+    (property "Reference" "R99"
+      (at 34.036 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 34.036 261.62 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 31.75 255.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 31.75 255.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 31.75 255.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4e7a8fe6-2c11-40c0-8648-fef0d8b5015e"))
+    (pin "2"
+      (uuid "a3a8e2b7-624d-4220-87ab-3d9348070649"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R99")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 31.75 251.46)
+      (xy 31.75 248.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "74a9aeda-7f0f-43e9-80c7-a07c6c5ee0b7"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 31.75 248.92 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "30feecce-3544-47da-afa3-362051fbc47a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 31.75 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 31.75 259.08)
+      (xy 31.75 261.62))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "321b44d1-9b43-48c3-9aba-f1e6f60f08ce"))
+  (label "N99"
+    (at 31.75 261.62 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "98d1352f-21d4-41eb-b8ef-3f0c0bac1afd"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 59.69 252.73 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c2ea01b7-9ec8-48c1-8f83-3e0117cd0019")
+    (property "Reference" "D99"
+      (at 57.658 247.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 57.658 259.616 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 59.69 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 59.69 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 59.69 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "6049880a-2250-485c-a3c1-00c9d62853ff"))
+    (pin "2"
+      (uuid "9d2e2c38-42fc-4ac8-b1ce-bfe4018467ca"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D99")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 55.88 252.73)
+      (xy 53.34 252.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ccef54d1-d041-41a5-a526-dd605c2f47ce"))
+  (symbol
+    (lib_id "power:GND")
+    (at 53.34 252.73 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "16b86168-a1e3-432a-976f-aab5f391843c")
+    (property "Reference" "#PWR_ROW3_05"
+      (at 53.34 258.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 53.34 256.53 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 53.34 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 53.34 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "6ace11d3-5e64-46b9-ba89-66cea246792a"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_05")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 63.5 252.73)
+      (xy 66.04 252.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a3fedba3-1ddc-4fc7-b520-f7621432c0d9"))
+  (label "N99"
+    (at 66.04 252.73 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "a4fd4724-ab9a-474b-b8f0-433384683300"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 95.25 252.73 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "acde529a-bbdc-4297-90e9-161d55042616")
+    (property "Reference" "D2099"
+      (at 95.25 247.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 95.25 258.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 95.25 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 95.25 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 95.25 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "dd4d1a0c-3a6e-4356-bd26-af2d784c2ee2"))
+    (pin "2"
+      (uuid "72d2a70f-e187-4078-8c10-e8a9df119c49"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D2099")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 91.44 252.73)
+      (xy 88.9 252.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3b1996fd-1328-4656-b498-38def1c0b39e"))
+  (global_label "L3"
+    (shape bidirectional)
+    (at 88.9 252.73 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "619c5df7-cf0c-45f3-905a-cb486085f582")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 88.9 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 99.06 252.73)
+      (xy 101.6 252.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ad1ba256-98c5-4083-849a-db956720d704"))
+  (label "N99"
+    (at 101.6 252.73 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "24a03b6d-a1d7-4b9e-b5a4-27bea2fbf0de"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 130.81 252.73 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "98809e53-6f3f-475c-a5d7-56ac2e00aa87")
+    (property "Reference" "D5099"
+      (at 130.81 247.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 130.81 258.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 130.81 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 130.81 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 130.81 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "55c552e0-459a-4c4a-bd03-9fd9262c5e9c"))
+    (pin "2"
+      (uuid "4f7d96f5-1f42-4367-968b-413be17f3af5"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D5099")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 127 252.73)
+      (xy 124.46 252.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "09347aa5-8e02-4e16-8529-b2f3f431eceb"))
+  (global_label "L11"
+    (shape bidirectional)
+    (at 124.46 252.73 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "5340f069-3e47-4518-bceb-30dc43dbcf78")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 124.46 252.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 134.62 252.73)
+      (xy 137.16 252.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "29a1e95d-40eb-4b6e-a718-d4758840fe25"))
+  (label "N99"
+    (at 137.16 252.73 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "f38f43fb-70cf-4ad9-9cbb-719d4a029e25"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 208.28 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "987df8b3-a9da-4609-9ceb-ca7778d13373")
+    (property "Reference" "R98"
+      (at 210.566 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 210.566 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 208.28 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 208.28 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 208.28 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "148ec5f4-38f3-4e9a-999f-4932d5307b7f"))
+    (pin "2"
+      (uuid "470a61d4-6ca8-4253-9dc1-6ad1fb4838bb"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R98")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 208.28 52.07)
+      (xy 208.28 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ebaedcd9-dad7-463a-b288-0dac7a6e15b8"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 208.28 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "3ac6ec2f-93cf-42ac-98ab-11696eba73fd")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 208.28 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 208.28 59.69)
+      (xy 208.28 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "537b70e7-5d7c-4f3e-b09a-d45a70665a92"))
+  (label "N98"
+    (at 208.28 62.23 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "e5856c2c-a718-4389-861f-71429de23765"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 236.22 53.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "033bec08-155e-4c7a-949e-5b520c8e978f")
+    (property "Reference" "D98"
+      (at 234.188 48.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 234.188 60.226 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 236.22 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 236.22 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 236.22 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9cf03b61-becb-4a58-9950-881b33829f04"))
+    (pin "2"
+      (uuid "b5de1195-7d5c-417d-9b3d-ad64ced14008"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D98")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 232.41 53.34)
+      (xy 229.87 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9f3c793c-dd0f-4240-bd2b-c9fd7e527c0b"))
+  (symbol
+    (lib_id "power:GND")
+    (at 229.87 53.34 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "97d57793-5b02-40d9-9b58-115ae81d6fdc")
+    (property "Reference" "#PWR_ROW3_06"
+      (at 229.87 59.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 229.87 57.14 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 229.87 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 229.87 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "2cac3f81-ed17-4a7f-bb18-1c478026bee9"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_06")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 240.03 53.34)
+      (xy 242.57 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0c43e0fc-8a8e-4071-bbc2-a24d7f869674"))
+  (label "N98"
+    (at 242.57 53.34 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "8dec5eb8-116a-4a6a-9b27-be3168dcf3ed"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 270.51 53.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e9197077-c226-4307-a110-f0fe094d4107")
+    (property "Reference" "D1098"
+      (at 270.51 48.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 270.51 59.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 270.51 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 270.51 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 270.51 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "15e5d8a9-a445-4a71-bbcd-58213f087245"))
+    (pin "2"
+      (uuid "7f256892-58c2-42a9-a533-82bf8f846c3e"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D1098")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 266.7 53.34)
+      (xy 264.16 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "442947be-19d9-49ee-bdd1-0a92e6f3e87a"))
+  (global_label "L2"
+    (shape bidirectional)
+    (at 264.16 53.34 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "985e8fd3-8093-425a-94d1-a31978a7d889")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 264.16 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 274.32 53.34)
+      (xy 276.86 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "05aa5cab-86f9-4ec6-aa83-dcba6f91885e"))
+  (label "N98"
+    (at 276.86 53.34 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "bcff12b9-e479-4959-95ed-467db5a1376a"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 306.07 53.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "85fa4534-3695-41c3-83a9-d9d8a39bef0f")
+    (property "Reference" "D4098"
+      (at 306.07 48.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 306.07 59.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 306.07 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 306.07 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 306.07 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "c834677e-31bb-4455-a1b2-4b09ba6d7af7"))
+    (pin "2"
+      (uuid "69370f91-006b-4e49-9b0a-d22349b1f49d"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D4098")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 302.26 53.34)
+      (xy 299.72 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b2c29ce2-057c-43fa-9e55-51cc0d0fcfd9"))
+  (global_label "L7"
+    (shape bidirectional)
+    (at 299.72 53.34 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "ae0648fe-51be-427c-905e-a1710ccbab66")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 299.72 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 309.88 53.34)
+      (xy 312.42 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ecd7cfa5-3792-4234-a51a-f084ff9a9e13"))
+  (label "N98"
+    (at 312.42 53.34 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "7d71f782-3f7d-4f9f-bb5e-77efa637dbd5"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 208.28 104.14 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bf6c90f3-cc4b-4e1f-9fbb-5b2a73309535")
+    (property "Reference" "R97"
+      (at 210.566 99.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 210.566 110.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 208.28 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 208.28 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 208.28 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "166c3559-53bd-4d5d-a579-4857ad341771"))
+    (pin "2"
+      (uuid "7745ad2b-54d5-4bbb-a91d-7a0c1b8cfe36"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R97")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 208.28 100.33)
+      (xy 208.28 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d593cc3c-f4a0-4962-9f87-ba00b2df4b91"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 208.28 97.79 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "403bc7aa-5000-4260-8545-42ed83509b7c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 208.28 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 208.28 107.95)
+      (xy 208.28 110.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6a5a9818-8482-4a37-811a-2df62562a63d"))
+  (label "N97"
+    (at 208.28 110.49 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "427182ff-aa35-42a8-8a05-572d885ce277"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 236.22 101.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "62e7e333-8166-4c7a-a8e6-199dae13a97d")
+    (property "Reference" "D97"
+      (at 234.188 96.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 234.188 108.486 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 236.22 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 236.22 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 236.22 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "701221b1-2bb7-45c7-8f99-c654e4253b41"))
+    (pin "2"
+      (uuid "692b18d9-fbcb-4ee7-a9b3-4bc64cf00ec6"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D97")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 232.41 101.6)
+      (xy 229.87 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "99e58581-533e-4b02-935e-279ee28ece54"))
+  (symbol
+    (lib_id "power:GND")
+    (at 229.87 101.6 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "04c762f2-12f9-4a92-af03-3a648379597a")
+    (property "Reference" "#PWR_ROW3_07"
+      (at 229.87 107.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 229.87 105.4 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 229.87 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 229.87 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "900f2b04-e4f1-4707-8838-69c63bdae429"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_07")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 240.03 101.6)
+      (xy 242.57 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "16d74453-7b1e-4a30-a95b-5609a255ce9f"))
+  (label "N97"
+    (at 242.57 101.6 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "675f3651-8852-4efa-9a88-daa5521ec1fa"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 208.28 152.4 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ee530d05-7d0b-476f-8bc3-35cf814f466a")
+    (property "Reference" "R96"
+      (at 210.566 147.32 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 210.566 158.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 208.28 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 208.28 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 208.28 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "cc6a68a3-2dd7-48b6-ab6f-22a6382b7858"))
+    (pin "2"
+      (uuid "e012f863-0769-47ce-8b14-9ce990bbe201"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R96")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 208.28 148.59)
+      (xy 208.28 146.05))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "33b6851e-4e12-490d-8634-66398f7894db"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 208.28 146.05 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "3d202a3a-eb0b-476e-ac5a-a1565e5d5f04")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 208.28 146.05 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 208.28 156.21)
+      (xy 208.28 158.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3b1e8075-720e-4e1f-ba33-0b6756048549"))
+  (label "N96"
+    (at 208.28 158.75 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "a4c95e90-59a0-4db4-9da0-609a0e628d27"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 236.22 149.86 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "90915a7d-dc41-4583-a8a4-ab95fa484fb3")
+    (property "Reference" "D96"
+      (at 234.188 144.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 234.188 156.746 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 236.22 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 236.22 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 236.22 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f0b4bb26-1ea2-4cb2-bd4a-2ebda1fa7025"))
+    (pin "2"
+      (uuid "c86efab7-cb61-45d6-bc7b-08481510547f"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D96")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 232.41 149.86)
+      (xy 229.87 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "48db84bd-d676-484f-a7d8-f50302ffdc56"))
+  (symbol
+    (lib_id "power:GND")
+    (at 229.87 149.86 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "d09710cb-b306-4ffb-851e-0f4ded34b617")
+    (property "Reference" "#PWR_ROW3_08"
+      (at 229.87 155.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 229.87 153.66 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 229.87 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 229.87 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "45f2c991-f1a9-43af-853b-d510f26371cb"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_08")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 240.03 149.86)
+      (xy 242.57 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "86083b96-e16d-40e6-b0c6-2593d684bf43"))
+  (label "N96"
+    (at 242.57 149.86 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "e92e6292-da9f-47a5-b6a6-ded6b448b4aa"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 270.51 149.86 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "62a7d384-b05c-4517-944c-e1b0afe5a71a")
+    (property "Reference" "D1096"
+      (at 270.51 144.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 270.51 155.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 270.51 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 270.51 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 270.51 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f547311a-a214-42ba-aa0a-853f8ba153a5"))
+    (pin "2"
+      (uuid "dbe36d86-f23b-491f-a13f-c21f59631ad0"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D1096")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 266.7 149.86)
+      (xy 264.16 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b9acd049-a136-4dd3-b961-abd7dbf470c6"))
+  (global_label "L2"
+    (shape bidirectional)
+    (at 264.16 149.86 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "073fd4ed-1c00-4c7b-a497-8dc6b6e38245")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 264.16 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 274.32 149.86)
+      (xy 276.86 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c8f837de-43a1-45c2-8b72-6b0493496680"))
+  (label "N96"
+    (at 276.86 149.86 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "434ce671-55ee-44d3-9090-3482783300cd"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 306.07 149.86 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6e0a3546-e432-4525-90b6-1c4775204f09")
+    (property "Reference" "D2096"
+      (at 306.07 144.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 306.07 155.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 306.07 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 306.07 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 306.07 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f408235b-fb31-41e2-b9c2-d18a3ed58fb6"))
+    (pin "2"
+      (uuid "e06e17f0-20fa-44ba-8b19-16604d236660"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D2096")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 302.26 149.86)
+      (xy 299.72 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fa0a3540-ad68-4cdb-ade6-ce47f72c2127"))
+  (global_label "L3"
+    (shape bidirectional)
+    (at 299.72 149.86 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "18d32a26-53c4-465f-9153-561d084b8440")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 299.72 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 309.88 149.86)
+      (xy 312.42 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d98dd37c-6438-438f-8ae7-7e5aa1abc9ec"))
+  (label "N96"
+    (at 312.42 149.86 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "5223ca02-a5a9-4718-a43b-855b6a01db7a"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 208.28 201.93 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "035e70d4-eb57-457d-8ebd-f287e97f2829")
+    (property "Reference" "R95"
+      (at 210.566 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 210.566 208.28 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 208.28 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 208.28 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 208.28 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "3827851d-2620-42c8-a7b5-8f87a560618a"))
+    (pin "2"
+      (uuid "d6f79fb3-0bc0-4969-8071-68a022e224e5"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R95")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 208.28 198.12)
+      (xy 208.28 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d01474b5-e410-4acf-aee8-1293a8333c50"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 208.28 195.58 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "261cc757-648c-4137-acf2-f08420ae659f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 208.28 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 208.28 205.74)
+      (xy 208.28 208.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4773b6d6-1d6f-419c-be15-e00a2648eecc"))
+  (label "N95"
+    (at 208.28 208.28 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "3f0e3ea9-c0fa-4544-a3a3-cdb29ae24308"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 236.22 199.39 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bcbfd8e8-6974-44c1-ac9a-6065725e0fa6")
+    (property "Reference" "D95"
+      (at 234.188 194.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 234.188 206.276 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 236.22 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 236.22 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 236.22 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "20179e96-8b92-4575-9f19-21086e619986"))
+    (pin "2"
+      (uuid "053dcae4-97b0-4f9c-8f99-f8e4c0a943c6"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D95")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 232.41 199.39)
+      (xy 229.87 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0e3db863-6de9-4b0d-80ef-a9a5025b247c"))
+  (symbol
+    (lib_id "power:GND")
+    (at 229.87 199.39 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "288fedb2-e895-4a22-8680-305b48ee4866")
+    (property "Reference" "#PWR_ROW3_09"
+      (at 229.87 205.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 229.87 203.19 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 229.87 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 229.87 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "3d63a633-cfa8-419f-a43f-49f53faf5365"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_09")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 240.03 199.39)
+      (xy 242.57 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7c451fe2-8c0f-442d-972c-e9370e393782"))
+  (label "N95"
+    (at 242.57 199.39 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "14639c7b-3b31-402d-b103-800758d7bb6b"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 270.51 199.39 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "0f71554e-5470-4e71-a13a-67f92d509833")
+    (property "Reference" "D3095"
+      (at 270.51 194.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 270.51 205.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 270.51 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 270.51 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 270.51 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "14be5d1d-5eeb-40db-bbb5-532aa22423a8"))
+    (pin "2"
+      (uuid "c6adce3f-cfc0-49ec-8993-ae2932b16c7e"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D3095")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 266.7 199.39)
+      (xy 264.16 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a7cea633-8d77-4d21-b783-36fb3ac1d4f8"))
+  (global_label "L5"
+    (shape bidirectional)
+    (at 264.16 199.39 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "b20bf2bb-dd81-4a72-98ed-e3c3a0030b64")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 264.16 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 274.32 199.39)
+      (xy 276.86 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d9c10e90-e12b-4366-bee5-b32379216f64"))
+  (label "N95"
+    (at 276.86 199.39 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "0dcd9ddd-eb27-4d94-8c73-24c21e3ca88f"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 208.28 250.19 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "660c4e7d-0fc8-4956-9f6d-3d34f853da50")
+    (property "Reference" "R94"
+      (at 210.566 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 210.566 256.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 208.28 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 208.28 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 208.28 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4e2dabcf-8ed4-4f63-b7c9-403981779065"))
+    (pin "2"
+      (uuid "3e74292c-e1a4-4cee-8d2d-5c0b669e5537"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R94")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 208.28 246.38)
+      (xy 208.28 243.84))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2148dcac-389f-4296-a380-bb33369d4dc3"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 208.28 243.84 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "28ab3b85-ea37-42bb-b8af-751d787fec52")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 208.28 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 208.28 254)
+      (xy 208.28 256.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "afebc4d6-e448-421f-bf1b-dac8543994ef"))
+  (label "N94"
+    (at 208.28 256.54 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "240dcc02-58bf-490f-84f6-e635a31a0d8d"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 236.22 247.65 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "733c617a-e6dc-4d7b-85ca-993cb8603a08")
+    (property "Reference" "D94"
+      (at 234.188 242.78 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 234.188 254.536 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 236.22 247.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 236.22 247.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 236.22 247.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ecac78ca-2113-4a2c-b911-111fc2a1ede6"))
+    (pin "2"
+      (uuid "4dc0192e-71b0-4290-9850-73b8fa2cae25"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D94")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 232.41 247.65)
+      (xy 229.87 247.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9de971e3-2921-49a0-b48f-ffbd39c76fc6"))
+  (symbol
+    (lib_id "power:GND")
+    (at 229.87 247.65 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "4bebd5f5-6bb0-48e4-9bb4-b6ca49249f32")
+    (property "Reference" "#PWR_ROW3_10"
+      (at 229.87 253.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 229.87 251.45 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 229.87 247.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 229.87 247.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "5b1e1554-24fc-4832-b9d2-7e303d3a6251"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_10")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 240.03 247.65)
+      (xy 242.57 247.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bfed4b1b-113d-4b93-92b2-2f4410d9f013"))
+  (label "N94"
+    (at 242.57 247.65 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "e1f6d617-40ea-4c88-91e5-56db48049998"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 270.51 247.65 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5d39c60a-c615-4b6b-9ba4-4f65e962e2a3")
+    (property "Reference" "D1094"
+      (at 270.51 242.78 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 270.51 253.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 270.51 247.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 270.51 247.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 270.51 247.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "67e532a5-6dbc-4d50-9856-c8011d018c35"))
+    (pin "2"
+      (uuid "b4366b1f-9de2-4751-b56c-00b74115e85b"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D1094")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 266.7 247.65)
+      (xy 264.16 247.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9cc211fb-0b1d-4112-be80-2884d35091a7"))
+  (global_label "L2"
+    (shape bidirectional)
+    (at 264.16 247.65 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "c6c28193-1ebd-45ef-be91-5833668ef6db")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 264.16 247.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 274.32 247.65)
+      (xy 276.86 247.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8a361735-c50d-41e4-8ada-4d7629eef50c"))
+  (label "N94"
+    (at 276.86 247.65 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "4162ce34-2e1b-41a2-8d1f-cc1d193c2b85"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 383.54 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "43ba4d71-e642-4509-a1a7-208fa8fbce35")
+    (property "Reference" "R93"
+      (at 385.826 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 385.826 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 383.54 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 383.54 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 383.54 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "eeecb4ac-7982-4a77-9353-045bf28321dd"))
+    (pin "2"
+      (uuid "f6139d96-de3b-4fd6-8328-e7779e946a78"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R93")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 383.54 52.07)
+      (xy 383.54 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "234b232a-9637-4e09-85b1-a45bcdcf2070"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 383.54 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "2a6ce5a8-6035-450f-a964-cd0762c837c2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 383.54 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 383.54 59.69)
+      (xy 383.54 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b33a9a5f-ed46-4ba9-88a8-a745e7889a6b"))
+  (label "N93"
+    (at 383.54 62.23 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "f2a56220-c993-4632-920d-3cd72738cb27"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 411.48 53.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1f2550fd-a0b4-4d00-bcbc-a43c582c9b27")
+    (property "Reference" "D93"
+      (at 409.448 48.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 409.448 60.226 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 411.48 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 411.48 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 411.48 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "241a1a31-fb78-4f71-9fe3-6755a1ab1347"))
+    (pin "2"
+      (uuid "4cf35d6f-af55-46c6-96ea-908b06112190"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D93")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 407.67 53.34)
+      (xy 405.13 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d43ae6b8-9c0b-4b76-8091-7a99cc47c8e7"))
+  (symbol
+    (lib_id "power:GND")
+    (at 405.13 53.34 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "408a4bfc-2216-4fa6-832b-5ea9ccb940fc")
+    (property "Reference" "#PWR_ROW3_11"
+      (at 405.13 59.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 405.13 57.14 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 405.13 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 405.13 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9f4df53c-5bd0-4810-84d1-eedf277817f7"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_11")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 415.29 53.34)
+      (xy 417.83 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "33bb7877-f789-4d50-bb9d-aa93b46f1555"))
+  (label "N93"
+    (at 417.83 53.34 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "c3e3220a-4d5b-4133-a5d8-e7b328d64abb"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 447.04 53.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "153dcfd1-563d-4e6a-a920-4f51b0947f3d")
+    (property "Reference" "D2093"
+      (at 447.04 48.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 447.04 59.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 447.04 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 447.04 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 447.04 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "0330970d-a920-47b5-a73a-2603a94afe20"))
+    (pin "2"
+      (uuid "25c6351c-baf8-49a8-a001-b6246806f240"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D2093")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 443.23 53.34)
+      (xy 440.69 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "705002b1-deec-49f4-835f-9e744d7c91c5"))
+  (global_label "L3"
+    (shape bidirectional)
+    (at 440.69 53.34 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "11f0ae6f-9f4f-4fc0-8144-98994c1e371f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 440.69 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 450.85 53.34)
+      (xy 453.39 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "83bf4a9d-aa28-4638-8bd6-f6babe36cbd3"))
+  (label "N93"
+    (at 453.39 53.34 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "5de1d5c0-17b5-45d4-b2b5-b2156145a0a8"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 383.54 104.14 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a2d73bf5-0cd8-452d-a125-3fe0da51ade9")
+    (property "Reference" "R92"
+      (at 385.826 99.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 385.826 110.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 383.54 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 383.54 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 383.54 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "e301ba59-03e8-42f1-8796-2c8378923766"))
+    (pin "2"
+      (uuid "0ae7e715-0920-435d-b94c-3c8b6224937c"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R92")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 383.54 100.33)
+      (xy 383.54 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8dacc616-10bf-48d2-8a6c-5ede181ace2f"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 383.54 97.79 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "f5cbd1e3-dd2b-419f-b6bb-5d26281ea7c9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 383.54 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 383.54 107.95)
+      (xy 383.54 110.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c5744904-03c4-488f-9474-5bb0ef8f7e7b"))
+  (label "N92"
+    (at 383.54 110.49 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "86a341d1-9283-42ef-b46e-1f7152ddc0b5"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 411.48 101.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c92204fc-3bc3-4543-b249-c4eb576f4a33")
+    (property "Reference" "D92"
+      (at 409.448 96.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 409.448 108.486 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 411.48 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 411.48 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 411.48 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "60063679-8b19-4893-9ece-62769a970638"))
+    (pin "2"
+      (uuid "65e5de17-8d18-41ad-9bf3-1cfc0da9fd93"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D92")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 407.67 101.6)
+      (xy 405.13 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "63edf2d5-f935-408d-8047-0ac3d5b8133a"))
+  (symbol
+    (lib_id "power:GND")
+    (at 405.13 101.6 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "aa732c49-be80-4581-9ffa-de0d1be85e6c")
+    (property "Reference" "#PWR_ROW3_12"
+      (at 405.13 107.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 405.13 105.4 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 405.13 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 405.13 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "2a125ff3-e48c-48d1-96dc-d8384e8ab270"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_12")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 415.29 101.6)
+      (xy 417.83 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6ecef085-27bc-4a65-b136-5da260f5a74e"))
+  (label "N92"
+    (at 417.83 101.6 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "df06ed42-c406-4210-985d-ffc59ad87047"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 447.04 101.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fa88e49d-281e-4525-b656-81b88168984a")
+    (property "Reference" "D1092"
+      (at 447.04 96.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 447.04 107.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 447.04 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 447.04 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 447.04 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "8fd3e393-5d86-4d5a-9238-bbca0b290e80"))
+    (pin "2"
+      (uuid "efefb1c3-8d01-41f0-828a-a622e6e63020"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D1092")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 443.23 101.6)
+      (xy 440.69 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "87a63fd6-e871-409b-b6c8-5f6c0b532530"))
+  (global_label "L2"
+    (shape bidirectional)
+    (at 440.69 101.6 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "0b1aaece-995d-4edd-88f5-a5e1712435d1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 440.69 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 450.85 101.6)
+      (xy 453.39 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e03ae5a9-d917-4469-add9-bb7415c7c438"))
+  (label "N92"
+    (at 453.39 101.6 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "68707c7e-6f0a-4cec-b409-7985e30309b3"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 383.54 152.4 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "62ab5453-ebf1-4efe-a39b-0723a23de954")
+    (property "Reference" "R91"
+      (at 385.826 147.32 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 385.826 158.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 383.54 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 383.54 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 383.54 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "276532bd-2bbd-42d9-b4f6-8a32b2316730"))
+    (pin "2"
+      (uuid "66fd911b-4db5-4381-b82b-fc9d6b748080"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R91")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 383.54 148.59)
+      (xy 383.54 146.05))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "489c32dc-f7ee-404f-8c71-20647596e68f"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 383.54 146.05 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "7247364e-5967-4101-b4f1-8575faf9650a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 383.54 146.05 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 383.54 156.21)
+      (xy 383.54 158.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "73103a12-1881-4eba-b922-edf2c5a58d50"))
+  (label "N91"
+    (at 383.54 158.75 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "4180ec65-a515-4dfb-96b7-9d4673310f86"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 411.48 149.86 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "36ce216e-115c-4897-bff3-55def3f2f3e8")
+    (property "Reference" "D91"
+      (at 409.448 144.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 409.448 156.746 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 411.48 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 411.48 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 411.48 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "28e77a6e-8196-4e81-a1f6-80f4a8025cf2"))
+    (pin "2"
+      (uuid "75aad3f1-6e46-437b-982e-cec64e85ccf9"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D91")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 407.67 149.86)
+      (xy 405.13 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "61864d5c-a548-4029-bbc0-a1be685f1d5d"))
+  (symbol
+    (lib_id "power:GND")
+    (at 405.13 149.86 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "4b1e986b-c25d-4a8e-8ea0-1ff6aa50c2bd")
+    (property "Reference" "#PWR_ROW3_13"
+      (at 405.13 155.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 405.13 153.66 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 405.13 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 405.13 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "254b743a-b02b-4842-a951-db357ed7849f"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_13")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 415.29 149.86)
+      (xy 417.83 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "37c70e95-9b1c-484b-a83f-10135936d5d8"))
+  (label "N91"
+    (at 417.83 149.86 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "e09f05ee-7ecf-400f-b60e-4d2b4602fb59"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 447.04 149.86 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6aca5179-67eb-4201-bd51-e4b00b9d3ad7")
+    (property "Reference" "D4091"
+      (at 447.04 144.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 447.04 155.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 447.04 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 447.04 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 447.04 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9a9db263-6f50-4a26-a462-fb7fde8187dd"))
+    (pin "2"
+      (uuid "8a38e778-d1d6-4caa-8fa3-7410ab59b8d8"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D4091")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 443.23 149.86)
+      (xy 440.69 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "87fc0c2e-96f3-401d-b14d-cc76d06f1ccf"))
+  (global_label "L7"
+    (shape bidirectional)
+    (at 440.69 149.86 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "1b654938-8414-452b-acc7-71c759106c20")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 440.69 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 450.85 149.86)
+      (xy 453.39 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f269c69d-ac37-45d9-99bc-3e19919a2819"))
+  (label "N91"
+    (at 453.39 149.86 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "8f510e7a-3d4b-4553-b8dc-2d1858bab8f9"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 483.87 149.86 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "cbe82420-6314-48de-8b22-0c33a5adb03b")
+    (property "Reference" "D6091"
+      (at 483.87 144.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 483.87 155.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 483.87 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 483.87 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 483.87 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f7b083cb-c252-4784-b412-5c19b0a00609"))
+    (pin "2"
+      (uuid "807af860-641e-454d-9607-e82def5dd2d6"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D6091")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 480.06 149.86)
+      (xy 477.52 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "45219565-1503-4f4e-8c50-15a931652376"))
+  (global_label "L13"
+    (shape bidirectional)
+    (at 477.52 149.86 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "a6ff466b-8a4d-42f7-bc17-543963ccd92b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 477.52 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 487.68 149.86)
+      (xy 490.22 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e7b98a6b-a30b-47d5-b26b-4c5a6c06b63d"))
+  (label "N91"
+    (at 490.22 149.86 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "f2d7137c-693e-474a-be1d-4752dbafaf2c"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 383.54 201.93 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "df8f72db-b1c4-4b77-88b6-ef9bfa095397")
+    (property "Reference" "R132"
+      (at 385.826 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 385.826 208.28 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 383.54 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 383.54 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 383.54 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "07f15e5a-9c86-4abd-adf9-213afbbdb654"))
+    (pin "2"
+      (uuid "760ca8bf-847e-47b6-be32-0a5bd495f354"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R132")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 383.54 198.12)
+      (xy 383.54 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c8af7141-68c1-46f0-9be9-24b5f853f5cc"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 383.54 195.58 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "55dfcb35-23c6-470a-8f70-ca24a070e94f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 383.54 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 383.54 205.74)
+      (xy 383.54 208.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5a518d72-350f-4207-b136-a79b018acf3e"))
+  (label "N132"
+    (at 383.54 208.28 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "b1a86587-efdb-4cde-9baf-26e6f88a0d10"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 411.48 199.39 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "85e18c41-49d5-46af-9d79-73c18ba87268")
+    (property "Reference" "D132"
+      (at 409.448 194.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 409.448 206.276 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 411.48 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 411.48 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 411.48 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "b72f2755-be6d-4344-b172-daf233b97890"))
+    (pin "2"
+      (uuid "26353b1f-6a6f-4cec-b6c2-53f312433716"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D132")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 407.67 199.39)
+      (xy 405.13 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a54ec362-f4d9-4be6-b50d-dec0e287b676"))
+  (symbol
+    (lib_id "power:GND")
+    (at 405.13 199.39 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "31f6c7e1-53ff-4d3a-8e58-8f80c2c32a2a")
+    (property "Reference" "#PWR_ROW3_14"
+      (at 405.13 205.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 405.13 203.19 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 405.13 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 405.13 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ace24e12-52d4-4876-b98d-936fa8508321"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_14")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 415.29 199.39)
+      (xy 417.83 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "61c79865-12a8-4f6e-b0ff-2fc100e95bd0"))
+  (label "N132"
+    (at 417.83 199.39 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "0624525d-9ada-46f7-9017-1986b14104b5"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 448.31 199.39 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "964e4958-aebc-4718-9215-f769570aedf7")
+    (property "Reference" "D1132"
+      (at 448.31 194.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 448.31 205.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 448.31 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 448.31 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 448.31 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "c8c43a77-cfe1-4a87-bfc2-e1defe64877b"))
+    (pin "2"
+      (uuid "6a2676ff-3235-4134-a65b-5b77ab2233ac"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D1132")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 444.5 199.39)
+      (xy 441.96 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a7a6078e-4caf-4050-b184-41d7d3076530"))
+  (global_label "L2"
+    (shape bidirectional)
+    (at 441.96 199.39 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "003da0ca-e1ed-4b52-8fda-5f3221515ad9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 441.96 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 452.12 199.39)
+      (xy 454.66 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a60b56f6-4034-4442-a54c-b56230aeaec3"))
+  (label "N132"
+    (at 454.66 199.39 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "234103ba-faad-4a2a-8341-1aef0d846d80"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 485.14 199.39 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "17fe7197-f1b9-493f-b0f6-f5ede15870bd")
+    (property "Reference" "D2132"
+      (at 485.14 194.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 485.14 205.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 485.14 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 485.14 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 485.14 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "8bf6f08c-1573-4227-aa80-910e828c0f3b"))
+    (pin "2"
+      (uuid "6894ed0c-8610-42de-a8fe-68b9c3e98b12"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D2132")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 481.33 199.39)
+      (xy 478.79 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9d89fa84-89e2-42a6-a769-b5d065140141"))
+  (global_label "L3"
+    (shape bidirectional)
+    (at 478.79 199.39 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "759f5f19-39d4-407e-8f6a-412934c452e4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 478.79 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 488.95 199.39)
+      (xy 491.49 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8f8bede4-ef5e-4d8a-a09b-b18064bf41c9"))
+  (label "N132"
+    (at 491.49 199.39 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "8dcfe271-1a98-4887-b300-1ac468f573b6"))
+  (symbol
+    (lib_id "SieveParts:D")
+    (at 521.97 199.39 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "101bfebb-930a-4db7-83e3-29b3717541e3")
+    (property "Reference" "D5132"
+      (at 521.97 194.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1N4148WT"
+      (at 521.97 205.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SOD-523"
+      (at 521.97 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 521.97 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "1N4148WT"
+      (at 521.97 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "acba9aad-eab9-48fa-8725-cb301fab48d8"))
+    (pin "2"
+      (uuid "24fe9ea2-7672-4eb6-bf81-c28084d7ced7"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D5132")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 518.16 199.39)
+      (xy 515.62 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4bbf4e17-52f1-4801-bbd4-dff9a9f75bc8"))
+  (global_label "L11"
+    (shape bidirectional)
+    (at 515.62 199.39 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "2c30ead2-870a-4c78-bfcd-043765920cea")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 515.62 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 525.78 199.39)
+      (xy 528.32 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1757fdb7-5055-4725-947c-13aa99ddf006"))
+  (label "N132"
+    (at 528.32 199.39 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "4a546687-7039-45b2-8f67-29d0bf62bfac"))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 383.54 251.46 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ce06a8d3-3b48-4c0c-a225-9ebac4d738d8")
+    (property "Reference" "R181"
+      (at 385.826 246.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2.2k"
+      (at 385.826 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0402_1005Metric"
+      (at 383.54 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 383.54 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-072K2L"
+      (at 383.54 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4a845cdf-9b9e-4a7a-a1df-d0d481af5e17"))
+    (pin "2"
+      (uuid "79b5b7b6-8e5d-496f-864d-5618ce6a67be"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "R181")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 383.54 247.65)
+      (xy 383.54 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "89967cef-0771-43b1-b2e3-0c3cddce83b9"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 383.54 245.11 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "a44f1ca1-e160-40f3-b286-30009ee3056c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 383.54 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 383.54 255.27)
+      (xy 383.54 257.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "db9e4210-c15f-47b4-b4d2-5234cabf54a4"))
+  (label "N181"
+    (at 383.54 257.81 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "f16d5fb1-372e-4913-ab97-5c7c43f7e9c8"))
+  (symbol
+    (lib_id "SieveParts:LED")
+    (at 411.48 248.92 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d647768a-31c2-44d3-b72d-e273c931353d")
+    (property "Reference" "D181"
+      (at 409.448 244.05 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "blue"
+      (at 409.448 255.806 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:LED_0805_2012Metric"
+      (at 411.48 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 411.48 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LTST-C171TBKT"
+      (at 411.48 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "1a84ca77-fa53-4c1c-86a1-2fb028ac9b02"))
+    (pin "2"
+      (uuid "dcd47a39-b377-491e-aae0-a113ed8eeab6"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "D181")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 407.67 248.92)
+      (xy 405.13 248.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "83d24b56-387a-49ec-93c9-8654d4caa076"))
+  (symbol
+    (lib_id "power:GND")
+    (at 405.13 248.92 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "ec7822de-5ea2-47c0-a369-1b7c68ad1f73")
+    (property "Reference" "#PWR_ROW3_15"
+      (at 405.13 254.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 405.13 252.72 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 405.13 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 405.13 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "d867323b-2b32-4897-8e46-5934bf9557db"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc"
+          (reference "#PWR_ROW3_15")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 415.29 248.92)
+      (xy 417.83 248.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "34ca5945-bf54-468d-91c2-438aa7eb7ed3"))
+  (label "N181"
+    (at 417.83 248.92 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "aa9c8f41-f633-4cde-b0a0-98b9f7066707"))
+  (text "Row 3 of the spiral: 199 146 101 100 99 98 97 96 95 94 93 92 91 132 181"
+    (at 22.86 22.86 0)
+    (effects
+      (font
+        (size 2.2 2.2) bold)
+      (justify left bottom))
+    (uuid "65406b57-e564-4e42-9904-28629a7e0e36")))

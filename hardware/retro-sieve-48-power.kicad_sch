@@ -1,0 +1,2404 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "6c02fc6c-b387-4e6c-888e-d2f69df3ebd3")
+  (paper "A4")
+  (title_block
+    (title "RETRO SIEVE 48 - Power")
+    (date "2027-01-01")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Not built, not tested")
+    (comment 2 "License: MIT (c) 2027 haruka_apps"))
+  (lib_symbols
+    (symbol "SieveParts:USB_C_Receptacle_USB2.0_16P"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 22.225 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "USB_C_Receptacle_USB2.0_16P"
+        (at 0 19.685 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 3.81 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+        (at 3.81 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "usb universal serial bus type-C USB2.0"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "USB 2.0-only 16P Type-C Receptacle connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "USB*C*Receptacle*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "USB_C_Receptacle_USB2.0_16P_0_0"
+        (rectangle
+          (start -0.254 -17.78)
+          (end 0.254 -16.764)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 10.16 -14.986)
+          (end 9.144 -15.494)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 10.16 -12.446)
+          (end 9.144 -12.954)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 10.16 -4.826)
+          (end 9.144 -5.334)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 10.16 -2.286)
+          (end 9.144 -2.794)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 10.16 0.254)
+          (end 9.144 -0.254)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 10.16 2.794)
+          (end 9.144 2.286)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 10.16 7.874)
+          (end 9.144 7.366)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 10.16 10.414)
+          (end 9.144 9.906)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 10.16 15.494)
+          (end 9.144 14.986)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "USB_C_Receptacle_USB2.0_16P_0_1"
+        (rectangle
+          (start -10.16 17.78)
+          (end 10.16 -17.78)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (arc
+          (start -8.89 -3.81)
+          (mid -6.985 -5.7067)
+          (end -5.08 -3.81)
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -7.62 -3.81)
+          (mid -6.985 -4.4423)
+          (end -6.35 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -7.62 -3.81)
+          (mid -6.985 -4.4423)
+          (end -6.35 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline)))
+        (rectangle
+          (start -7.62 -3.81)
+          (end -6.35 3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline)))
+        (arc
+          (start -6.35 3.81)
+          (mid -6.985 4.4423)
+          (end -7.62 3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -6.35 3.81)
+          (mid -6.985 4.4423)
+          (end -7.62 3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline)))
+        (arc
+          (start -5.08 3.81)
+          (mid -6.985 5.7067)
+          (end -8.89 3.81)
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center -2.54 1.143)
+          (radius 0.635)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline)))
+        (circle
+          (center 0 -5.842)
+          (radius 1.27)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy -8.89 -3.81)
+            (xy -8.89 3.81))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -5.08 3.81)
+            (xy -5.08 -3.81))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -5.842)
+            (xy 0 4.318))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -3.302)
+            (xy -2.54 -0.762)
+            (xy -2.54 0.508))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -2.032)
+            (xy 2.54 0.508)
+            (xy 2.54 1.778))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 4.318)
+            (xy 0 6.858)
+            (xy 1.27 4.318)
+            (xy -1.27 4.318))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline)))
+        (rectangle
+          (start 1.905 1.778)
+          (end 3.175 3.048)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline))))
+      (symbol "USB_C_Receptacle_USB2.0_16P_1_1"
+        (pin passive line
+          (at 0 -22.86 90)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "A1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -22.86 90)
+          (length 5.08) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "A12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 15.24 15.24 180)
+          (length 5.08)
+          (name "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "A4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 10.16 180)
+          (length 5.08)
+          (name "CC1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "A5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -2.54 180)
+          (length 5.08)
+          (name "D+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "A6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name "D-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "A7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -12.7 180)
+          (length 5.08)
+          (name "SBU1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "A8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 15.24 15.24 180)
+          (length 5.08) hide
+          (name "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "A9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -22.86 90)
+          (length 5.08) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "B1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -22.86 90)
+          (length 5.08) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "B12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 15.24 15.24 180)
+          (length 5.08) hide
+          (name "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "B4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 7.62 180)
+          (length 5.08)
+          (name "CC2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "B5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -5.08 180)
+          (length 5.08)
+          (name "D+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "B6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "D-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "B7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -15.24 180)
+          (length 5.08)
+          (name "SBU2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "B8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 15.24 15.24 180)
+          (length 5.08) hide
+          (name "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "B9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 -22.86 90)
+          (length 5.08)
+          (name "SHIELD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "S1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SieveParts:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SieveParts:Polyfuse"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "F"
+        (at -2.54 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Polyfuse"
+        (at 2.54 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 1.27 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Resettable fuse, polymeric positive temperature coefficient"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "*polyfuse* *PTC*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "Polyfuse_0_1"
+        (rectangle
+          (start -0.762 2.54)
+          (end 0.762 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 -2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.524 2.54)
+            (xy -1.524 1.524)
+            (xy 1.524 -1.524)
+            (xy 1.524 -2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Polyfuse_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SieveParts:SMF5V0A"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "SMF5V0A"
+        (at 0 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "SieveParts:D_SMF"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "https://www.vishay.com/doc?85881"
+        (at -1.27 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "diode TVS voltage suppressor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "200W unidirectional Transil Transient Voltage Suppressor, 5Vrwm, SMF"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "D*SMF*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "SMF5V0A_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy -1.27 1.27)
+            (xy -1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 1.27)
+            (xy 1.27 -1.27)
+            (xy -1.27 0)
+            (xy 1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "SMF5V0A_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "A1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SieveParts:C"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SieveParts:TestPoint"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.762) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 5.08 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 5.08 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "test point tp"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "test point"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "Pin* Test*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "TestPoint_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "TestPoint_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SieveParts:MountingHole"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "H"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "MountingHole"
+        (at 0 3.175 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "mounting hole"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Mounting Hole without connection"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "MountingHole*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "MountingHole_0_1"
+        (circle
+          (center 0 0)
+          (radius 1.27)
+          (stroke
+            (width 1.27)
+            (type default))
+          (fill
+            (type none)))))
+    (symbol "power:PWR_FLAG"
+      (power)
+      (pin_numbers hide)
+      (pin_names
+        (offset 0) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#FLG"
+        (at 0 1.905 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "PWR_FLAG"
+        (at 0 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "flag power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "PWR_FLAG_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name "pwr"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol "PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))))
+  (text "USB-C input, 5 V only: PTC and surge protection. No data lines are used"
+    (at 24.86 35.48 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "cb8463c5-66d9-470d-b330-52252cf53508"))
+  (polyline
+    (pts
+      (xy 22.86 30.48)
+      (xy 225.02 30.48)
+      (xy 225.02 107.92)
+      (xy 22.86 107.92)
+      (xy 22.86 30.48))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "9bab5dff-c853-49f5-98df-f4d2d0afb21c"))
+  (text "Test points"
+    (at 24.86 116.92 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "18f87d2d-5dc8-4f95-86cf-b25346fa25c8"))
+  (polyline
+    (pts
+      (xy 22.86 111.92)
+      (xy 131.98 111.92)
+      (xy 131.98 140.82)
+      (xy 22.86 140.82)
+      (xy 22.86 111.92))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "96fc6a8f-4a97-4b7d-9295-f17249fd138c"))
+  (symbol
+    (lib_id "SieveParts:USB_C_Receptacle_USB2.0_16P")
+    (at 40.64 71.12 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c7567a2c-1dcf-4c1b-b264-1c177f384124")
+    (property "Reference" "J1"
+      (at 33.02 49.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "USB-C"
+      (at 45.64 94.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+      (at 40.64 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 40.64 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "USB4105-GF-A"
+      (at 40.64 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "A1"
+      (uuid "fc5fe6bc-259b-4bb8-b9cb-0f5f1d77445a"))
+    (pin "A12"
+      (uuid "a9c4b158-88f4-490f-b8c2-126854789acc"))
+    (pin "A4"
+      (uuid "1c703a0b-6e2d-4cc0-8834-395451bba2aa"))
+    (pin "A5"
+      (uuid "5e135d71-c815-4f93-82a1-1975c6180d89"))
+    (pin "A6"
+      (uuid "51078496-e2ed-4448-ab79-f8626c1c1d62"))
+    (pin "A7"
+      (uuid "e9fba837-950f-4b49-8cc2-770d003164a5"))
+    (pin "A8"
+      (uuid "784a8cbf-67cc-48a5-a39a-2d47af059a07"))
+    (pin "A9"
+      (uuid "27b30625-423d-4963-9ac9-b4df6d866d4f"))
+    (pin "B1"
+      (uuid "7778d495-3159-4fdf-9e66-9f56c423ed11"))
+    (pin "B12"
+      (uuid "3912525a-b727-4dac-ad01-706c9073e477"))
+    (pin "B4"
+      (uuid "923c8000-ed91-4bca-a210-6fb3d42e0cd0"))
+    (pin "B5"
+      (uuid "28a394b1-27b8-45cb-b91f-94cf2a1eb1b5"))
+    (pin "B6"
+      (uuid "a72bf46d-d3a5-46b4-afa3-40da46efab63"))
+    (pin "B7"
+      (uuid "b1d1646b-bba8-45bd-8f9f-5df094b49b52"))
+    (pin "B8"
+      (uuid "8cb6b629-871b-46a3-91b0-97146f4cb1e9"))
+    (pin "B9"
+      (uuid "938d4fdd-6449-41ba-aae5-e29ffaab5e18"))
+    (pin "S1"
+      (uuid "b767dc33-a7d1-4d0a-8464-17196df5cd87"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "J1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 40.64 93.98)
+      (xy 40.64 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7457ce1d-e743-4600-832d-1c58dd274518"))
+  (symbol
+    (lib_id "power:GND")
+    (at 40.64 96.52 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "a2dbf428-0a98-4cd4-8b07-6374878c84fa")
+    (property "Reference" "#PWR_PWR_01"
+      (at 40.64 102.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 40.64 100.32 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 40.64 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 40.64 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "bdd16cac-0715-415c-86e7-be67183677ed"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#PWR_PWR_01")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 55.88 55.88)
+      (xy 58.42 55.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "55fb5556-a48f-4676-ae88-9e6b00be2e61"))
+  (label "VBUS"
+    (at 58.42 55.88 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "a5ef453c-174c-4e75-a5ba-2bbc5e23add3"))
+  (wire
+    (pts
+      (xy 55.88 60.96)
+      (xy 58.42 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "72ce28f4-99d2-43ab-9c2a-b0c5cebb5e33"))
+  (label "CC1"
+    (at 58.42 60.96 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "705cc71e-d72c-4443-9d0a-138d82988d36"))
+  (no_connect
+    (at 55.88 73.66)
+    (uuid "e98d49d6-7351-46ca-ad6a-453818b8d1ad"))
+  (no_connect
+    (at 55.88 68.58)
+    (uuid "28e2ba78-7b95-4f14-960b-98cd95aa44d8"))
+  (no_connect
+    (at 55.88 83.82)
+    (uuid "127f5a78-c718-4135-bf95-191a377e3702"))
+  (wire
+    (pts
+      (xy 55.88 63.5)
+      (xy 58.42 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ae5c9532-feb8-4781-a2f9-1a87db7e69ab"))
+  (label "CC2"
+    (at 58.42 63.5 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "da780973-32a0-45ad-b54f-547e9a810676"))
+  (no_connect
+    (at 55.88 76.2)
+    (uuid "6511773b-082d-416f-9a41-ed683e21bc99"))
+  (no_connect
+    (at 55.88 71.12)
+    (uuid "0944432d-6cf2-48e2-89cb-33befc1844e6"))
+  (no_connect
+    (at 55.88 86.36)
+    (uuid "bfc4614e-051b-4e87-9d55-1a6045a6ba07"))
+  (wire
+    (pts
+      (xy 33.02 93.98)
+      (xy 33.02 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "65ae5758-f930-4d20-a6db-76e75072ad99"))
+  (symbol
+    (lib_id "power:GND")
+    (at 33.02 96.52 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "b1490b06-160b-4065-ac07-6f45aa857602")
+    (property "Reference" "#PWR_PWR_02"
+      (at 33.02 102.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 33.02 100.32 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 33.02 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 33.02 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "76c45a59-f069-4895-b40c-f9683b0fe613"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#PWR_PWR_02")
+          (unit 1)))))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 80.01 57.15 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1fe689d5-c4be-469a-9d29-39bf517e5ee4")
+    (property "Reference" "R1001"
+      (at 82.296 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "5.1k"
+      (at 82.296 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0603_1608Metric"
+      (at 80.01 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 80.01 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0603FR-075K1L"
+      (at 80.01 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "313492ad-11e2-4733-8c52-df0da6d2b3ba"))
+    (pin "2"
+      (uuid "35c416e0-d761-4b00-a192-38f8df7be76e"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "R1001")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 80.01 53.34)
+      (xy 80.01 50.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "22b6c04c-1b1d-42b9-9542-2412ed9895b6"))
+  (label "CC1"
+    (at 80.01 50.8 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "31b07f6d-5263-42b1-836a-954e3cd4f61f"))
+  (wire
+    (pts
+      (xy 80.01 60.96)
+      (xy 80.01 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a341fe0d-90b3-481e-a1b9-7ecdd1ed9ec3"))
+  (symbol
+    (lib_id "power:GND")
+    (at 80.01 63.5 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "0b6c0dfe-c6df-4355-ac00-58b4f7a8f778")
+    (property "Reference" "#PWR_PWR_03"
+      (at 80.01 69.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 80.01 67.3 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 80.01 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 80.01 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f01f0da9-973d-40e3-9057-e4ff12982d0b"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#PWR_PWR_03")
+          (unit 1)))))
+  (symbol
+    (lib_id "SieveParts:R")
+    (at 99.06 57.15 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "81f31d5c-d238-4560-a39f-bce9163e820d")
+    (property "Reference" "R1002"
+      (at 101.346 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "5.1k"
+      (at 101.346 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:R_0603_1608Metric"
+      (at 99.06 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 99.06 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0603FR-075K1L"
+      (at 99.06 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a10a5afd-4737-4aa5-bc53-8f4f02d14fb0"))
+    (pin "2"
+      (uuid "ed5bd197-d48e-4b17-a6ed-811a9de4ae20"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "R1002")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 99.06 53.34)
+      (xy 99.06 50.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "176d6b13-d34f-464d-a07e-cc281f613b4b"))
+  (label "CC2"
+    (at 99.06 50.8 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "89a68ded-6118-439b-82a3-92631892dbf4"))
+  (wire
+    (pts
+      (xy 99.06 60.96)
+      (xy 99.06 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "92fb6cf1-7488-4b67-8074-13e6c5cb19a5"))
+  (symbol
+    (lib_id "power:GND")
+    (at 99.06 63.5 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "662fca6a-779f-4eca-946b-0b61ad7b4f25")
+    (property "Reference" "#PWR_PWR_04"
+      (at 99.06 69.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 99.06 67.3 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 99.06 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 99.06 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4ad5833f-ca7d-4215-8d4c-ea0ca90f3b12"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#PWR_PWR_04")
+          (unit 1)))))
+  (symbol
+    (lib_id "SieveParts:Polyfuse")
+    (at 118.11 57.15 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "20ace909-3063-48de-b8a9-d8a97ae5a156")
+    (property "Reference" "F1"
+      (at 120.904 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "PTC 1.1A 16V"
+      (at 120.904 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:Fuse_1812_4532Metric"
+      (at 118.11 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 118.11 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "MF-MSMF110/16X-2"
+      (at 118.11 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "6a10917d-750b-4401-a878-4dcd03d4644a"))
+    (pin "2"
+      (uuid "1ed019c0-4f67-4c25-94a8-269738689dab"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "F1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 118.11 53.34)
+      (xy 118.11 50.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "671bce0a-2f3c-4af7-88f6-d90a32e08144"))
+  (label "VBUS"
+    (at 118.11 50.8 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "d8170664-55fa-49ca-9850-92dbfb3055a9"))
+  (wire
+    (pts
+      (xy 118.11 60.96)
+      (xy 118.11 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5be62595-0999-4e08-a79e-8943ea407260"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 118.11 63.5 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "f2651afb-e3a1-44fc-b922-f01388d6974e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 118.11 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (symbol
+    (lib_id "SieveParts:SMF5V0A")
+    (at 156.21 54.61 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "da1e38a6-3732-4e48-aa15-86ea9dbab81c")
+    (property "Reference" "D1"
+      (at 156.21 49.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SMF5.0A"
+      (at 156.21 60.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:D_SMF"
+      (at 156.21 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 156.21 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "SMF5.0A"
+      (at 156.21 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "25757b68-8c9e-47d7-978d-e2c0aaea0d53"))
+    (pin "2"
+      (uuid "31403dec-8e43-4d06-82b6-25088679952e"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "D1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 152.4 54.61)
+      (xy 149.86 54.61))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0a72b150-ca0b-4751-acee-f299af21bf18"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 149.86 54.61 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "2519eee4-f883-4513-b057-61d70c28209d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 149.86 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 160.02 54.61)
+      (xy 162.56 54.61))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f4db446b-5fb9-4aae-bfff-78979e660f29"))
+  (symbol
+    (lib_id "power:GND")
+    (at 162.56 54.61 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "05189b27-39dd-465b-8d82-dd5f1aef7d6c")
+    (property "Reference" "#PWR_PWR_05"
+      (at 162.56 60.61 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 162.56 58.41 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 162.56 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 162.56 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "263697f7-c659-44e2-8f2d-83ba10a5b65b"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#PWR_PWR_05")
+          (unit 1)))))
+  (symbol
+    (lib_id "SieveParts:C")
+    (at 181.61 57.15 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "0a671708-190e-41ca-a306-7b753843db1e")
+    (property "Reference" "C1"
+      (at 184.912 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10u 10V"
+      (at 184.912 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:C_0805_2012Metric"
+      (at 181.61 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 181.61 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CC0805KRX5R6BB106"
+      (at 181.61 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "bcc22391-b7c6-426d-bf49-dc3c72b61249"))
+    (pin "2"
+      (uuid "1d66a73a-d5f4-4fde-a5f8-a0a42aedd96c"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "C1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 181.61 53.34)
+      (xy 181.61 50.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4ddc9806-ac9b-49c6-9b4d-949df760fb50"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 181.61 50.8 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "8ca7f6a1-c387-4bd1-a798-94fc13bf8411")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 181.61 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 181.61 60.96)
+      (xy 181.61 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4108f52e-6b4a-4a70-b88a-808dde41afcc"))
+  (symbol
+    (lib_id "power:GND")
+    (at 181.61 63.5 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "ae8e84cb-5879-434b-aa53-2286e0de6fc6")
+    (property "Reference" "#PWR_PWR_06"
+      (at 181.61 69.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 181.61 67.3 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 181.61 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 181.61 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "8f80fb8a-d72c-44f6-9329-5fc1129d5cfe"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#PWR_PWR_06")
+          (unit 1)))))
+  (symbol
+    (lib_id "SieveParts:C")
+    (at 205.74 57.15 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3c609639-e312-4ca3-ad7f-5e2a41ca7b1b")
+    (property "Reference" "C2"
+      (at 209.042 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10u 10V"
+      (at 209.042 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:C_0805_2012Metric"
+      (at 205.74 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 205.74 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CC0805KRX5R6BB106"
+      (at 205.74 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "67673f9b-6a2e-4ae2-9411-e7cab6848487"))
+    (pin "2"
+      (uuid "baed82e9-8a1f-4471-8af1-adad97c60cda"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "C2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 205.74 53.34)
+      (xy 205.74 50.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "58504e51-cc50-48a9-9b7f-f07855d92d1e"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 205.74 50.8 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "dce4496b-3536-466d-9de2-2e97d5650f91")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 205.74 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 205.74 60.96)
+      (xy 205.74 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7cab20b7-c479-4a74-aa00-64ff9d92d4f8"))
+  (symbol
+    (lib_id "power:GND")
+    (at 205.74 63.5 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "39e7d8c7-cc57-4511-95ed-34938034c5be")
+    (property "Reference" "#PWR_PWR_07"
+      (at 205.74 69.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 205.74 67.3 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 205.74 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 205.74 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "998e0322-bf97-47fb-aae8-b714f16c70a8"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#PWR_PWR_07")
+          (unit 1)))))
+  (symbol
+    (lib_id "SieveParts:TestPoint")
+    (at 30.48 125.73 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "af64b335-f43c-469c-99ab-87f22cfe2c64")
+    (property "Reference" "TP1"
+      (at 31.75 124.46 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "5V0"
+      (at 31.75 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:TestPoint_Pad_D1.5mm"
+      (at 30.48 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 30.48 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "6ceae4ed-4f20-4c95-acd2-bce6e432eb6c"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "TP1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 30.48 125.73)
+      (xy 30.48 128.27))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3dd29c83-1386-4441-a4d6-d113d0f639e5"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 30.48 128.27 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "fc9a2ff4-901b-4c8e-8014-a321c90b31d7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 30.48 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (symbol
+    (lib_id "SieveParts:TestPoint")
+    (at 45.72 125.73 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "a2f0b3f9-6d7a-4c75-ba75-477be3099db2")
+    (property "Reference" "TP2"
+      (at 46.99 124.46 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "GND"
+      (at 46.99 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:TestPoint_Pad_D1.5mm"
+      (at 45.72 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 45.72 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "85c3f729-cf21-4c98-a3ef-61fab50ffa82"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "TP2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 45.72 125.73)
+      (xy 45.72 128.27))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "757b2b30-4189-4efe-b4b4-1b1fcdaccc5f"))
+  (symbol
+    (lib_id "power:GND")
+    (at 45.72 128.27 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "1c404cd0-67e3-4315-a3d8-885e148eb5d7")
+    (property "Reference" "#PWR_PWR_08"
+      (at 45.72 134.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 45.72 132.07 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 45.72 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 45.72 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "46177443-fd23-4920-9905-41954d867306"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#PWR_PWR_08")
+          (unit 1)))))
+  (symbol
+    (lib_id "SieveParts:MountingHole")
+    (at 62.23 128.27 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "e682be37-d732-4965-a160-11ad0ff8d923")
+    (property "Reference" "H1"
+      (at 66.04 124.46 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M3"
+      (at 66.04 133.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:MountingHole_3.2mm_M3"
+      (at 62.23 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 62.23 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "H1")
+          (unit 1)))))
+  (symbol
+    (lib_id "SieveParts:MountingHole")
+    (at 81.28 128.27 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "6941b2cd-ce67-43bb-9a5d-9656b80fd1c9")
+    (property "Reference" "H2"
+      (at 85.09 124.46 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M3"
+      (at 85.09 133.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:MountingHole_3.2mm_M3"
+      (at 81.28 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 81.28 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "H2")
+          (unit 1)))))
+  (symbol
+    (lib_id "SieveParts:MountingHole")
+    (at 99.06 128.27 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "b317c8b8-d3fd-4b24-84c6-2df42d60673a")
+    (property "Reference" "H3"
+      (at 102.87 124.46 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M3"
+      (at 102.87 133.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:MountingHole_3.2mm_M3"
+      (at 99.06 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 99.06 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "H3")
+          (unit 1)))))
+  (symbol
+    (lib_id "SieveParts:MountingHole")
+    (at 118.11 128.27 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "e4dbb4f4-dba7-4435-9208-0e5de622795d")
+    (property "Reference" "H4"
+      (at 121.92 124.46 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M3"
+      (at 121.92 133.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SieveParts:MountingHole_3.2mm_M3"
+      (at 118.11 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 118.11 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "H4")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 33.02 152.4 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "2dd7d682-a78f-4895-a169-970aae045ae8")
+    (property "Reference" "#FLG01"
+      (at 33.02 147.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG"
+      (at 33.02 148.6 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (at 33.02 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 33.02 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "63047424-e147-477b-8bda-fdacc9e4fca9"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#FLG01")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 33.02 152.4)
+      (xy 33.02 154.94))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b9e54886-1206-4aa9-a856-0c99d8815121"))
+  (symbol
+    (lib_id "power:GND")
+    (at 33.02 154.94 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "a4986f74-8bfe-4b98-b071-d36a0f3d8013")
+    (property "Reference" "#PWR_PWR_09"
+      (at 33.02 160.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 33.02 158.74 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 33.02 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 33.02 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f2264be6-b982-4219-9a47-369000971352"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#PWR_PWR_09")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 58.42 152.4 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "dd44d1e1-6a31-4652-9544-53aad200450e")
+    (property "Reference" "#FLG02"
+      (at 58.42 147.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG"
+      (at 58.42 148.6 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (at 58.42 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 58.42 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "efe6228b-3c24-4167-a77d-f9ee824a485b"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#FLG02")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 58.42 152.4)
+      (xy 58.42 154.94))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2863bfde-6a28-42ae-8b8c-e6f64ebe89fe"))
+  (label "VBUS"
+    (at 58.42 154.94 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "2cd5eb83-c478-427f-ab18-37fe4978f32c"))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 86.36 152.4 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "11e073c6-79c2-4dc9-97d3-566f501ef55d")
+    (property "Reference" "#FLG03"
+      (at 86.36 147.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG"
+      (at 86.36 148.6 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (at 86.36 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 86.36 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "3d2b9577-990f-4bd5-8afa-6a746f8c293a"))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241/cb0cad1e-4d60-4263-88e7-e802b627ef1d"
+          (reference "#FLG03")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 86.36 152.4)
+      (xy 86.36 154.94))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "77efee6f-0265-46e0-a799-3abf8a42e324"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 86.36 154.94 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "b08edf54-8afb-42fe-97ff-3f92e9e11354")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 86.36 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (text "Power: USB-C, 5 V only"
+    (at 22.86 22.86 0)
+    (effects
+      (font
+        (size 2.2 2.2) bold)
+      (justify left bottom))
+    (uuid "dffb3b0c-f3ab-4522-b114-85de99cea7b1")))

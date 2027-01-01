@@ -1,0 +1,7 @@
+all 64 ways to set the switches, 224 lamps each: every lamp that should be lit carries 1.07 to 1.07 mA, every lamp that should be dark less than 0.001 uA
+lamps lit with all six on: 48
+current of the whole board: 240 mA with all lamps lit, 399 mA with all six switches on (the most of all 64: 399 mA)
+the most that each switch has to carry: 2: 214 mA, 3: 144 mA, 5: 87 mA, 7: 61 mA, 11: 38 mA, 13: 32 mA (its contacts: 300 mA each, two side by side)
+lamps that differ by 50 mV (one sigma): lit 1.01 to 1.13 mA, dark less than 0.001 uA
+bad luck: lamps that need 0.3 V less, diodes that need 0.2 V more, switches with 0.3 ohm: lit 1.20 to 1.20 mA, dark less than 0.001 uA
+4.6 V, and lamps that need 0.5 V more: the lit lamps still carry 0.68 to 0.68 mA

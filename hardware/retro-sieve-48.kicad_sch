@@ -1,0 +1,656 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "8e91579a-21c3-439e-90c1-91728c541241")
+  (paper "A3")
+  (title_block
+    (title "RETRO SIEVE 48")
+    (date "2027-01-01")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Retro Board Jam 2026 entry - not built, not tested")
+    (comment 2 "License: MIT (c) 2027 haruka_apps"))
+  (lib_symbols)
+  (sheet
+    (at 35 60)
+    (size 92 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 244 190 1))
+    (uuid "cb0cad1e-4d60-4263-88e7-e802b627ef1d")
+    (property "Sheetname" "Power"
+      (at 35 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-power.kicad_sch"
+      (at 35 100.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "2")))))
+  (sheet
+    (at 150 56)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "b6c006b4-3155-4d43-815c-2a41f03615cb")
+    (property "Sheetname" "Row 1"
+      (at 150 55.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row01.kicad_sch"
+      (at 150 70.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "3")))))
+  (sheet
+    (at 275 56)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "27969b14-2a67-4c0b-af94-5d78c3117314")
+    (property "Sheetname" "Row 2"
+      (at 275 55.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row02.kicad_sch"
+      (at 275 70.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "4")))))
+  (sheet
+    (at 150 78.5)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "a8490f89-dfa4-4cb4-8e8b-1ad2f7517cbc")
+    (property "Sheetname" "Row 3"
+      (at 150 77.8 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row03.kicad_sch"
+      (at 150 93.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "5")))))
+  (sheet
+    (at 275 78.5)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "386c206f-a639-4a75-be3a-82b21b8666f7")
+    (property "Sheetname" "Row 4"
+      (at 275 77.8 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row04.kicad_sch"
+      (at 275 93.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "6")))))
+  (sheet
+    (at 150 101)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "8e7af51f-82f8-4e7a-8323-a6a737d214f4")
+    (property "Sheetname" "Row 5"
+      (at 150 100.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row05.kicad_sch"
+      (at 150 115.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "7")))))
+  (sheet
+    (at 275 101)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "78c71ee4-27a8-4c33-8232-a8ddd9adef0e")
+    (property "Sheetname" "Row 6"
+      (at 275 100.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row06.kicad_sch"
+      (at 275 115.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "8")))))
+  (sheet
+    (at 150 123.5)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "6c7cac72-12c4-4f1d-8727-ba0237942916")
+    (property "Sheetname" "Row 7"
+      (at 150 122.8 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row07.kicad_sch"
+      (at 150 138.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "9")))))
+  (sheet
+    (at 275 123.5)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "ac198169-7fb7-4096-a1e9-19461041dfb6")
+    (property "Sheetname" "Row 8"
+      (at 275 122.8 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row08.kicad_sch"
+      (at 275 138.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "10")))))
+  (sheet
+    (at 150 146)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "0e7d56b6-20fb-477b-b35e-cbbb29bca53c")
+    (property "Sheetname" "Row 9"
+      (at 150 145.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row09.kicad_sch"
+      (at 150 160.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "11")))))
+  (sheet
+    (at 275 146)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "efb847f4-4ab0-4b8a-8c52-c215b2b9a32f")
+    (property "Sheetname" "Row 10"
+      (at 275 145.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row10.kicad_sch"
+      (at 275 160.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "12")))))
+  (sheet
+    (at 150 168.5)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "1847b9c1-5676-4c9c-b2dd-d7d956ce7284")
+    (property "Sheetname" "Row 11"
+      (at 150 167.8 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row11.kicad_sch"
+      (at 150 183.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "13")))))
+  (sheet
+    (at 275 168.5)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "43d7f5d7-459c-4ae4-bd13-adc3d7748e5e")
+    (property "Sheetname" "Row 12"
+      (at 275 167.8 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row12.kicad_sch"
+      (at 275 183.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "14")))))
+  (sheet
+    (at 150 191)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "e1b85e41-ef8f-4596-83b8-225aa5e70e1e")
+    (property "Sheetname" "Row 13"
+      (at 150 190.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row13.kicad_sch"
+      (at 150 205.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "15")))))
+  (sheet
+    (at 275 191)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "a19f4fe3-486c-48f9-a614-05799236397e")
+    (property "Sheetname" "Row 14"
+      (at 275 190.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row14.kicad_sch"
+      (at 275 205.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "16")))))
+  (sheet
+    (at 150 213.5)
+    (size 112 14)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 250 220 1))
+    (uuid "6fffbd3e-a71d-4d7a-9a36-02bf23600926")
+    (property "Sheetname" "Row 15"
+      (at 150 212.8 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-sieve-48-row15.kicad_sch"
+      (at 150 228.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-sieve-48"
+        (path "/8e91579a-21c3-439e-90c1-91728c541241"
+          (page "17")))))
+  (text "USB-C, 5 V. No data lines"
+    (at 38 68.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "ebdc6008-9b02-4dbd-8ee4-cdcaf758ac31"))
+  (text "PTC 1.1 A, surge diode, 20 uF"
+    (at 38 73.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "49862305-8b64-43f7-8de8-6bd17d14905d"))
+  (text "5 V for all 224 lamps"
+    (at 38 78.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "d9909283-4912-4532-bf06-30bf8a5f8bae"))
+  (text "197 196 195 194 193 192 191 190 189 188 187 186 185 184 183"
+    (at 153 64.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "f4c085d2-6055-47e9-becd-25b038d165b4"))
+  (text "198 145 144 143 142 141 140 139 138 137 136 135 134 133 182"
+    (at 278 64.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "70edaf2a-9157-497a-a7d4-3336e56d3395"))
+  (text "199 146 101 100 99 98 97 96 95 94 93 92 91 132 181"
+    (at 153 87 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "381df914-a940-4cd7-9c57-313966ef9425"))
+  (text "200 147 102 65 64 63 62 61 60 59 58 57 90 131 180"
+    (at 278 87 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "3a4c730d-c525-4602-ae8d-462028421e38"))
+  (text "201 148 103 66 37 36 35 34 33 32 31 56 89 130 179"
+    (at 153 109.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "ba9f06a7-88eb-4dfe-9472-5b6d1cd9ea6d"))
+  (text "202 149 104 67 38 17 16 15 14 13 30 55 88 129 178"
+    (at 278 109.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "658e5b9c-976d-42a3-a085-30e043fbdfe8"))
+  (text "203 150 105 68 39 18 5 4 3 12 29 54 87 128 177"
+    (at 153 132 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "4f698c13-9287-4b83-80b0-50c9ed3aa154"))
+  (text "204 151 106 69 40 19 6 1 2 11 28 53 86 127 176"
+    (at 278 132 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "ac5609c7-e773-4229-bd36-9c8052b08a5c"))
+  (text "205 152 107 70 41 20 7 8 9 10 27 52 85 126 175"
+    (at 153 154.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "c7e971b9-20cb-4c8b-a4c0-0e288d42ef4d"))
+  (text "206 153 108 71 42 21 22 23 24 25 26 51 84 125 174"
+    (at 278 154.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "e4c186e5-02cf-4519-aabb-764db3bba838"))
+  (text "207 154 109 72 43 44 45 46 47 48 49 50 83 124 173"
+    (at 153 177 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "644e2e77-e18c-4be3-aa54-64ff57dd2af2"))
+  (text "208 155 110 73 74 75 76 77 78 79 80 81 82 123 172"
+    (at 278 177 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "76921050-0c45-43c3-b332-0118080ae30b"))
+  (text "209 156 111 112 113 114 115 116 117 118 119 120 121 122 171"
+    (at 153 199.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "5b63de8e-49f0-4cba-a110-819383387f85"))
+  (text "210 157 158 159 160 161 162 163 164 165 166 167 168 169 170"
+    (at 278 199.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "f2b77a18-7d4b-42f0-99ec-434d771a1b5b"))
+  (text "211 212 213 214 215 216 217 218 219 220 221 222 223 224 225"
+    (at 153 222 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "f2d49119-d31b-4c0a-8fa1-516557d2a619"))
+  (text "RETRO SIEVE 48"
+    (at 35 30 0)
+    (effects
+      (font
+        (size 4 4) bold)
+      (justify left bottom))
+    (uuid "5a277afa-ee52-4d6f-8054-0bf418128e09"))
+  (text "Ulam's spiral of the numbers 1 to 225, and a switch for each of the primes 2, 3, 5, 7, 11, 13.  (rev 0.1, 2027-01-01)"
+    (at 35 37 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left bottom))
+    (uuid "c2278343-c1cc-4f9d-ac1d-cc4859ae0663"))
+  (text "How one square works"
+    (at 35 116 0)
+    (effects
+      (font
+        (size 1.8 1.8) bold)
+      (justify left bottom))
+    (uuid "9e305ff7-b2b4-4c6d-84b0-972ec49f78b5"))
+  (text "5 V goes through 2.2k into the lamp of the number."
+    (at 35 123 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "087f8160-a535-49e3-955e-ebe954f66717"))
+  (text "Each prime factor has its own diode, from the"
+    (at 35 130 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "256d5fbd-2391-424a-9789-b6018f545225"))
+  (text "lamp to the line of that prime (L2 ... L13)."
+    (at 35 137 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "120978e8-1a2d-40e8-a54b-2322d41552dd"))
+  (text "A switch connects its line to GND. The diodes"
+    (at 35 144 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "63fba20b-f698-4cf3-9ab0-094eac87f7a0"))
+  (text "then take the current, and the lamps of all"
+    (at 35 151 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "74c8d0d9-ac50-47fc-89da-84332b3b1b21"))
+  (text "multiples go dark. The lamp of the prime"
+    (at 35 158 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "044b587f-e46f-47e0-8579-08c30a4add7f"))
+  (text "has no diode and stays lit."
+    (at 35 165 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "3e61b0ca-6862-411f-8988-3bcdf39c33b0"))
+  (text ""
+    (at 35 172 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "73e94cd8-a1ed-41d7-94e1-eb44b109ea49"))
+  (text "1 is not a prime, so it has no lamp."
+    (at 35 179 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "26265f2d-7acb-4742-afef-c3d6e92e7269"))
+  (text ""
+    (at 35 186 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "ead8aa5d-d4c7-4dcf-8285-2085b9cfc1be"))
+  (text "Not built, not tested. No warranty."
+    (at 35 193 0)
+    (effects
+      (font
+        (size 1.8 1.8))
+      (justify left bottom))
+    (uuid "14576301-7a16-4391-a1c3-a75b0883711f"))
+  (sheet_instances
+    (path "/"
+      (page "1"))))

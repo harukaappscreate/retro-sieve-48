@@ -1,0 +1,18 @@
+ok  1556 pads have the net of the plan
+ok  every part is on its side
+ok  235 nets: the copper of each one is a single piece, and no piece belongs to two
+ok  224 lamps: resistor from 5 V to the anode, cathode to GND, and no lamp is joined to another
+ok  295 diodes: each switch reaches exactly the multiples of its number, and not the number itself: 2: 111, 3: 74, 5: 44, 7: 31, 11: 19, 13: 16
+ok  6 switches: both middle contacts on the line, one end to GND, the other end free
+ok  48 lamps that no switch can reach: they are the primes up to 225
+ok  the lamps stand on the spiral: from each number to the next it is one square, and square numbers stand on a diagonal
+ok  each diode lies with its cathode on the line of its prime
+ok  USB-C: the mouth points to the upper edge
+ok  USB-C: each CC pin has its own 5.1k to GND
+ok  surge diode: cathode (1) at 5 V; fuse between VBUS and 5 V
+ok  print, front: 0.20 mm away from every opening
+      narrower than 0.15 mm: 0 places []
+ok  print, back: 0.19 mm away from every opening
+      narrower than 0.15 mm: 0 places []
+wires (width: mm) {0.2: 13317, 0.25: 2278, 0.3: 199, 0.4: 20, 0.5: 2735, 0.6: 1023, 0.8: 2, 1.1: 3, 1.2: 6, 1.5: 177, 1.6: 96} holes 1030
+mistakes 0

@@ -1,0 +1,15 @@
+// Films the page frame by frame: node film.mjs <chrome> <puppeteer-core folder> <out folder> <width> <height>. Used for the animation in the README and the short video. Two more numbers, me and all: several of them can share the work. And from: the first frame that is needed
+import fs from 'fs'; import path from 'path'; const [, , exe, lib, out, w = 1280, h = 720, me = 0, all = 1, from = 0] = process.argv; const p = (await import(path.resolve(lib, 'lib/puppeteer/puppeteer-core.js'))).default; fs.mkdirSync(out, { recursive: true });
+const b = await p.launch({ executablePath: exe, args: ['--no-sandbox', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'], headless: true, protocolTimeout: 600000 }), pg = await b.newPage(); await pg.setViewport({ width: +w, height: +h });
+await pg.evaluateOnNewDocument(() => { window.__film = 1; window.__plain = 1; window.__t = 0; }); await pg.goto('file://' + path.resolve('../docs/index.html') + '?lang=en'); await pg.addStyleTag({ content: '#stage{position:fixed!important;inset:0;width:100vw!important;height:100vh!important;padding:0!important}#lang,main{display:none!important}body{display:block!important}' }); await new Promise(r => setTimeout(r, 1500));
+const go = s => pg.evaluate(s + ';1'); let n = 0; const marks = [], mark = s => marks.push([n, s]);
+const run = async ms => { const k = Math.round(ms / 1000 * 30); for (let i = 0; i < k; i++) { const mine = n % +all === +me && n >= +from; await pg.evaluate(async mine => { window.__blind = !mine; window.__t += 1000 / 30; __sieve.kick(false); __sieve.frame(); await 0; }, mine); if (mine) await pg.screenshot({ path: `${out}/${String(n).padStart(5, '0')}.jpg`, type: 'jpeg', quality: 93 }); n++; } };
+await pg.evaluate((w, h) => { const A = __sieve; A.cam.setViewOffset(w, h, w * .2, 0, w, h); A.start([0, 0, 0, 0, 0, 0]); A.view.d = 1; A.kick(); }, +w, +h);
+const look = (az, el, x, y, d, ms) => go(`__sieve.glide(${az}, ${el}, ${x}, ${y}, ${d}, ${ms})`), press = async (k, ms) => { await run(200); await go(`__sieve.press(${k})`); mark('p' + [2, 3, 5, 7, 11, 13][k]); await run(ms); };
+mark('title'); await run(3400); await look(-.12, -.26, 0, 0, .985, 12000); await press(0, 2900); await press(1, 2600); await press(2, 2100); await press(3, 2000); await press(4, 1700); await press(5, 1900);
+mark('left'); await look(-.05, -.2, 0, 0, 1, 1500); await run(2400);
+mark('why'); await look(-.42, -.62, -4, 4, .3, 2000); await run(2500); await look(-.1, -.5, 10, 8, .3, 3400); await run(3200);
+mark('join'); await look(-.05, -.2, 0, 0, 1, 1400); await run(1100); await go('__sieve.DO.join()'); await run(3900);
+mark('back'); await look(Math.PI - .1, .05, 0, 0, 1, 1500); await run(1900); mark('play'); await go("__sieve.S.view = 'back'; __sieve.DO.play()"); await look(Math.PI - .2, -.16, 4, 2, .5, 2400); await run(6600); await go('__sieve.stop()');
+mark('end'); await go('__sieve.start([0, 0, 0, 0, 0, 0])'); await look(-.05, -.2, 0, 0, 1, 1500); await run(3600);
+fs.writeFileSync(out + '/marks.json', JSON.stringify({ n, marks })); console.log(n, 'frames', JSON.stringify(marks)); await b.close();
